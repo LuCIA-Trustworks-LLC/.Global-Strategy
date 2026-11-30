@@ -311,4 +311,21 @@ and is what’s used to make predictions while the app is running on a device.
 </div>
 
 
+# LuCIA Trustworks Global Strategy
+
+LuCIA Trustworks, LLC. の企業統治、AIガバナンス、セキュリティ、
+技術採用およびライセンスの方針を管理するリポジトリです。
+
+| 文書 | 内容 |
+| --- | --- |
+| [行動規範](CODE_OF_CONDUCT.md) | 参加者が守る行動基準 |
+| [作業指示](AGENTS.md) | AIエージェントが作業するときのルール |
+| [貢献手順](CONTRIBUTING.md) | 変更提案、レビュー、承認の流れ |
+| [セキュリティ方針](SECURITY.md) | 脆弱性の報告と対応 |
+| [AIの権限と説明責任](governance/AUTHORITY-AND-ACCOUNTABILITY.md) | 認可、実行、監査の責任分担 |
+| [ライセンス方針](legal/LICENSE-POLICY.md) | 自社成果物と第三者資料の利用条件 |
+| [Apple開発環境](technology/apple/APPLE-SWIFT-XCODE-BOUNDARY.md) | Swift・Xcodeの適用範囲 |
+| [Firebase採用基準](technology/firebase/FIREBASE-ADOPTION-GATE.md) | Firebaseを導入する場合の審査項目 |
+
+方針の変更は、変更理由と影響、承認記録を追跡できる形で管理します。
 
