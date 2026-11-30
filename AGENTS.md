@@ -1,4 +1,4 @@
-# AI and Automation Work Rules
+## AI and Automation Work Rules
 
 ## Scope
 
@@ -38,3 +38,18 @@ Each AI-authored PR must disclose:
 7. Human approvals required
 
 An AI-generated result is a proposal until the authorized human review gate is complete.
+
+
+## AIエージェント作業指示
+
+1. 作業前に対象リポジトリ、ブランチ、既存文書を確認する。
+2. 変更は依頼された範囲に限定し、既存の判断や利用者の編集を尊重する。
+3. APIキー、`.env` の内容、認証情報、個人情報をコミットやログに記録しない。
+4. 公開範囲、権限、外部サービスへのデータ送信に変更がある場合は、
+   承認された範囲を確認してから実行する。
+5. 作業後は変更ファイル、検証結果、未確認事項を報告する。
+
+AIによる操作の認可と記録は
+[AIの権限と説明責任](governance/AUTHORITY-AND-ACCOUNTABILITY.md) に従う。
+
+
