@@ -2,7 +2,7 @@
 [![PyPI - Python Version](https://img.shields.io/pypi/pyversions/aws-sam-translator?label=Python)](https://pypi.org/project/aws-sam-translator/)
 
 
-# LuCIA Trustworks — Global Strategy " Supported by Omdia. "
+## LuCIA Trustworks — Global Strategy " Supported by Omdia. "
 
 
 This repository is the governance and operating baseline for LuCIA Trustworks, LLC., AegisAI Project, and SeaAI Project.
