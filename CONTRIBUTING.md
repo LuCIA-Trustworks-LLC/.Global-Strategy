@@ -17,3 +17,15 @@
 | Critical | Authorization, identity, audit, secrets, licenses, security policy | Executive/security owner approval plus evidence |
 
 AI agents cannot satisfy a human approval requirement.
+
+# 変更提案とレビュー
+
+1. 変更の目的、対象ファイル、影響範囲を記録します。
+2. 作業ブランチで編集し、`main` 宛てにPull Requestを作成します。
+3. PRには変更理由、確認した内容、残る課題を記載します。
+4. 方針、アクセス権、公開範囲に関わる変更は責任者の承認を記録します。
+
+セキュリティやガバナンスの方針変更には、変更提案用Issueフォームを使えます。
+脆弱性や秘密情報を含む報告は [SECURITY.md](SECURITY.md) に従ってください。
+
+
