@@ -39,3 +39,17 @@ or removal from the project.
 
 Security vulnerabilities must be reported according to SECURITY.md
 and must not be disclosed through public conduct reports.
+
+
+# 行動規範
+
+本規範は、このリポジトリの活動に参加する共同作業者とレビュー担当者に適用します。
+
+- 他の参加者を尊重し、指摘は変更内容、根拠、影響に向けます。
+- 差別、嫌がらせ、脅迫、個人情報の無断公開を禁止します。
+- 意見が分かれた場合は、判断に必要な事実と論点を整理します。
+
+行動に関する懸念は、リポジトリ管理者に非公開で伝えてください。
+管理者は事実を確認し、情報へのアクセスを対応に必要な範囲に限定します。
+
+
