@@ -64,3 +64,19 @@ Official references:
 - https://firebase.google.com/docs/emulator-suite
 - https://firebase.google.com/docs/projects/billing/firebase-pricing-plans
 - https://firebase.google.com/support/privacy
+
+# Firebase Adoption Review
+
+For proposals involving the use of Firebase, the specific product and the intended purpose must be identified. A designated manager responsible for oversight shall review the following items:
+
+| Review Item | Information to Record |
+| --- | --- |
+| Intended Purpose | Specific features to be used, intended users, and rationale for adoption |
+| Data | Data fields to be stored, storage location, retention period, and deletion procedures |
+| Access | User and service permissions, and verification results for restricted (prohibited) operations |
+| Operations | Environment isolation, logging, monitoring, and cost management |
+| Termination Procedures | Procedures for data migration, export, and deletion |
+
+The approval record must include the target environment, the scope of data permitted for use, and the verification results.
+
+
