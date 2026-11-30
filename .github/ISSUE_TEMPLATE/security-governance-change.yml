@@ -1,0 +1,28 @@
+name: Security Governance Change Proposal
+description: Propose changes to policies, permissions, scope of disclosure, or the adoption of new technologies.
+title: "[Change Proposal] "
+body:
+  - type: markdown
+    attributes:
+      value: "Please do not include API keys, personal information, or specific details regarding vulnerabilities; instead, follow the reporting procedures outlined in SECURITY.md."
+  - type: textarea
+    id: change
+    attributes:
+      label: Purpose and Scope of Change
+      description: Explain the reason for the change and identify the specific documents or systems affected.
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: Scope of Impact
+      description: Describe the impact on permissions, data, scope of disclosure, and existing operational processes.
+    validations:
+      required: true
+  - type: textarea
+    id: verification
+    attributes:
+      label: Verification Method and Approval
+      description: Specify the items to be verified, where to find the relevant evidence/audit trails, and the required approvals.
+    validations:
+      required: true
