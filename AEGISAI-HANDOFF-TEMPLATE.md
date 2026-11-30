@@ -1,4 +1,9 @@
+```text
 AegisAI / SeaAI 共通作業引き継ぎテンプレート
+```
+
+> [!NOTE]
+> 作業を引き継ぐときは、このテンプレートをコピーして使ってください。
 
 LuCIA Trustworks, LLC. · v0.1.0
 
