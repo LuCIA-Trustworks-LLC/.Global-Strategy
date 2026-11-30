@@ -27,3 +27,18 @@ Git is for reviewable source and small text evidence. Large datasets, VM images,
 ## HTTPS boundary
 
 HTTPS protects transport when correctly configured; it does not establish business authorization. Certificate validation, hostname verification, modern TLS, key protection, revocation strategy, API authentication, replay defense, request binding, rate limits, and audit remain separate controls.
+
+# Apple・Swift・Xcodeの適用範囲
+
+SwiftとXcodeは、Apple向けクライアントの開発、ビルド、署名、
+実機検証に使用します。
+
+| 項目 | 運用 |
+| --- | --- |
+| クライアント | UI、端末連携、認可済みAPIへの接続を担当する |
+| AegisAI | 操作の認可はKernel、認可後の実行はRuntimeが担当する |
+| ビルドと署名 | 使用したXcodeの版、対象OS、検証結果を記録する |
+| 認証情報 | APIキーや署名用の秘密情報は実行環境の秘密管理から供給する |
+
+端末機能や外部連携を追加する変更では、必要な権限とデータの送信先をレビューします。
+
