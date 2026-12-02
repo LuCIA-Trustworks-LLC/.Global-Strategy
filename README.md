@@ -1,7 +1,7 @@
 
 [![PyPI - Python Version](https://img.shields.io/pypi/pyversions/aws-sam-translator?label=Python)](https://pypi.org/project/aws-sam-translator/)
 [![](https://img.shields.io/github/v/release/swift-server/swift-openapi-async-http-client)](https://github.com/swift-server/swift-openapi-async-http-client/releases)
-[![](https://img.shields.io/endpoint?url=https%3A%2F%2Fswiftpackageindex.com%2Fapi%2Fpackages%2Fswift-server%2Fswift-openapi-async-http-client%2Fbadge%3Ftype%3Dswift-versions)](https://swiftpackageindex.com/swift-server/swift-openapi-async-http-client)
+[![](https://img.shields.io/endpoint?url=https%3A%2F%2Fswiftpackageindex.com%2Fapi%2Fpackages%2Fswift-server%2Fswift-openapi-async-http-client%2Fbadge%3Ftype%3Dswift-versions)](https://swiftpackageindex.com/swift-server/swift-openapi-async-http-client)[![homebrew](https://img.shields.io/homebrew/v/pandoc.svg)](https://formulae.brew.sh/formula/pandoc)
 [![](https://img.shields.io/endpoint?url=https%3A%2F%2Fswiftpackageindex.com%2Fapi%2Fpackages%2Fswift-server%2Fswift-openapi-async-http-client%2Fbadge%3Ftype%3Dplatforms)](https://swiftpackageindex.com/swift-server/swift-openapi-async-http-client)
 
 
@@ -15,14 +15,14 @@ This repository is the governance and operating baseline for LuCIA Trustworks, L
 
 
 
-## Repository purpose
+## Repository purpose.
 
 
 This repository defines how people, AI agents, software, evidence, and standards are governed. It does not contain production secrets, customer data, private keys, model weights, or large binary datasets.
 
 
 
-## Authority order
+## Authority order.
 
 
 1. Applicable law and signed company obligations
@@ -37,7 +37,7 @@ No AI system, provider, model, plugin, or tool may promote itself above this ord
 
 
 
-## Main areas
+## Main areas.
 
 
 | Path | Purpose |
@@ -52,7 +52,7 @@ No AI system, provider, model, plugin, or tool may promote itself above this ord
 
 
 
-## Status
+## Status.
 
 
 
@@ -61,14 +61,14 @@ Baseline v0.1 is a governance design, not a certification or legal opinion. A re
 
 
 
-## Contribution gate
+## Contribution gate.
 
 
 All changes use a pull request. Security-, governance-, license-, or authorization-sensitive changes require human approval from the designated owner. AI agents may draft and test; they may not self-approve, merge, publish, rotate credentials, or change their own authority.
 
 
 
-## Public references
+## Public references.
 
 
 - Apple PKI: https://www.apple.com/certificateauthority/
@@ -81,7 +81,7 @@ All changes use a pull request. Security-, governance-, license-, or authorizati
 
 
 
-## © 2026 AegisAI Project · © 2026 SeaAI Project · LuCIA Trustworks, LLC.
+## © 2026 AegisAI Project · © 2026 SeaAI Project · LuCIA Trustworks, LLC
 
 
 - LuCIA Trustworks, LLC.logo  © 2026 by LuCIA Trustworks, LLC. is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International. To view a copy of this license, visit https://creativecommons.org/licenses/by-nc-sa/4.0/
@@ -90,7 +90,7 @@ All changes use a pull request. Security-, governance-, license-, or authorizati
 -  © 2026 AegisAI Project.  © 2026 by LuCIA Trustworks, LLC. is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International. To view a copy of this license, visit https://creativecommons.org/licenses/by-nc-sa/4.0/
 
 
-# I will decline contact from those who cannot provide an answer regarding 
+# I will decline contact from those who cannot provide an answer regarding.
 
 
 - Please ensure you understand the three pillars as defined by MIT.
@@ -102,7 +102,7 @@ All changes use a pull request. Security-, governance-, license-, or authorizati
 
 <div align="center">
 
-# AegisAI
+# AegisAI.
 
 ### Built for the space between trust and autonomy.
 
@@ -116,7 +116,7 @@ All changes use a pull request. Security-, governance-, license-, or authorizati
 
 ---
 
-## The principle
+## The principle.
 
 > **Providers propose. The Kernel authorizes. The Runtime executes.**
 
@@ -148,7 +148,7 @@ AegisAI
 | **MCP** | Provides a controlled interoperability boundary |
 | **Config** | Holds canonical, reviewable system configuration |
 
-## Authorization model
+## Authorization model.
 
 Execution is bound to explicit contracts:
 
@@ -167,7 +167,7 @@ ISSUED ──▶ CLAIMED ──▶ CONSUMED
 
 Requests, grants, policies, provenance, and evidence are cryptographically bindable so that an approved action cannot be silently replaced at execution time.
 
-## Design commitments
+## Design commitments.
 
 - **Vendor neutrality** — no model, cloud, protocol, or platform becomes Kernel authority.
 - **Least privilege** — every execution receives only the authority it requires.
@@ -176,7 +176,7 @@ Requests, grants, policies, provenance, and evidence are cryptographically binda
 - **Evidence by design** — authorization and execution produce traceable audit records.
 - **Human accountability** — autonomy does not remove responsibility.
 
-## Governance direction
+## Governance direction.
 
 AegisAI is being developed with reference to established security and governance work, including:
 
@@ -187,24 +187,24 @@ AegisAI is being developed with reference to established security and governance
 
 These references inform the project; they do not imply certification, endorsement, or completed compliance.
 
-## Project status
+## Project status.
 
 > [!IMPORTANT]
 > AegisAI is under active research and development. It is not currently represented as a production-ready security product.
 
 Current work focuses on the authorization contract, grant lifecycle, policy binding, provenance, evidence, replay resistance, and auditable runtime execution.
 
-## Organization
+## Organization.
 
 AegisAI is a project of **LuCIA Trustworks, LLC.**  
 Related research and creative direction: **SeaAI Project.**
 
-## License
+## License.
 
 Documentation and project materials are licensed under the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-nc-sa/4.0/), unless a file states otherwise.
 
 
-## About the CSF 2.0 Community Profile Template
+## About the CSF 2.0 Community Profile Template.
 
 This template is provided as an optional supplemental resource to NIST CSWP #32, NIST Cybersecurity Framework 2.0: A Guide to Creating Community Profiles ("Community Profiles Guide").  The Community Profiles Guide provides considerations for creating and using Community Profiles to help implement CSF 2.0. The purpose of the template is to help communities develop their own Community Profiles.  
 
@@ -217,17 +217,17 @@ Please send questions or feedback regarding this template to framework-profiles@
 
 
 
-# Integrating a Core ML Model into Your App
+# Integrating a Core ML Model into Your App.
 
 Add a simple model to an app, 
 pass input data to the model, and process the model's predictions. 
 
-## Overview
+## Overview.
 
 This sample app uses a trained model, `MarsHabitatPricer.mlmodel`, 
 to predict habitat prices on Mars.
 
-## Add a Model to Your Xcode Project
+## Add a Model to Your Xcode Project.
 
 Add the model to your Xcode project by dragging the model into the project 
 navigator. 
@@ -239,7 +239,7 @@ In this sample, the inputs are the number of solar panels and greenhouses, as we
 as the lot size of the habitat (in acres). 
 The output is the predicted price of the habitat.
 
-## Create the Model in Code
+## Create the Model in Code.
 
 Xcode also uses information about the model’s inputs and outputs to 
 automatically generate a custom programmatic interface to the model, 
@@ -254,7 +254,7 @@ Use the generated `MarsHabitatPricer` class’s initializer to create the model:
 let marsHabitatPricer = try? MarsHabitatPricer(configuration: .init())
 ```
 
-## Get Input Values to Pass to the Model
+## Get Input Values to Pass to the Model.
 
 This sample app uses a `UIPickerView` to get the model’s input values from the user:
 
@@ -268,7 +268,7 @@ let greenhouses = pickerDataSource.value(for: selectedRow(for: .greenhouses), fe
 let size = pickerDataSource.value(for: selectedRow(for: .size), feature: .size)
 ```
 
-## Use the Model to Make Predictions
+## Use the Model to Make Predictions.
 
 The `MarsHabitatPricer` class has a generated 
 `prediction(solarPanels:greenhouses:size:)` method that’s used to predict a
@@ -294,7 +294,7 @@ priceLabel.text = priceFormatter.string(for: price)
 
 - Note: The generated `prediction(solarPanels:greenhouses:size:)` method can throw an error. The most common type of error you’ll encounter when working with Core ML occurs when the details of the input data don't match the details the model is expecting—for example, an image in the wrong format. 
 
-## Build and Run a Core ML App 
+## Build and Run a Core ML App.
 
 Xcode compiles the Core ML model 
 into a resource that’s been optimized to run on a device. 
@@ -315,7 +315,7 @@ and is what’s used to make predictions while the app is running on a device.
 </div>
 
 
-# LuCIA Trustworks Global Strategy
+# LuCIA Trustworks Global Strategy.
 
 LuCIA Trustworks, LLC. の企業統治、AIガバナンス、セキュリティ、
 技術採用およびライセンスの方針を管理するリポジトリです。
