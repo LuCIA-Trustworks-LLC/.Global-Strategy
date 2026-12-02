@@ -41,15 +41,15 @@ Security vulnerabilities must be reported according to SECURITY.md
 and must not be disclosed through public conduct reports.
 
 
-# 行動規範
+## Code of Conduct
 
-本規範は、このリポジトリの活動に参加する共同作業者とレビュー担当者に適用します。
+This code of conduct applies to all collaborators and reviewers participating in the activities of this repository.
 
-- 他の参加者を尊重し、指摘は変更内容、根拠、影響に向けます。
-- 差別、嫌がらせ、脅迫、個人情報の無断公開を禁止します。
-- 意見が分かれた場合は、判断に必要な事実と論点を整理します。
+- Respect other participants; focus your feedback on the changes themselves, the underlying rationale, and their impact.
+- Discrimination, harassment, intimidation, and the unauthorized disclosure of personal information are prohibited.
+- In the event of a disagreement, clarify the relevant facts and the points under discussion to facilitate a decision.
 
-行動に関する懸念は、リポジトリ管理者に非公開で伝えてください。
-管理者は事実を確認し、情報へのアクセスを対応に必要な範囲に限定します。
+Please report any concerns regarding conduct to the repository administrators privately.
+The administrators will verify the facts and restrict access to the information to only what is necessary to address the situation.
 
 
