@@ -1,4 +1,5 @@
-ssl logo]][www.openssl.org]
+Welcome to the OpenSSL Project
+==============================
 
 ## OpenSSL
 
