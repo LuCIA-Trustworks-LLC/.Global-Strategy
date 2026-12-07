@@ -102,6 +102,17 @@ All changes use a pull request. Security-, governance-, license-, or authorizati
 
 <div align="center">
 
+
+## Docker パートナー向け公式資料
+
+| 文書 | Docker公式PDF |
+| --- | --- |
+| 認定再販契約書 | [Docker Reseller Agreement - Authorized Partner](https://www.docker.com/app/uploads/2023/07/Docker_Authorized_Reseller_Agreement.pdf) |
+| パートナー行動規範 | [Docker Mariner Channel Partner Program Code of Conduct](https://www.docker.com/app/uploads/2023/07/Partner_Code_of_Conduct.pdf) |
+
+
+--------------
+
 # AegisAI.
 
 ### Built for the space between trust and autonomy.
