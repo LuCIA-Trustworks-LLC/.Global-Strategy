@@ -11,11 +11,20 @@
 
 > Providers propose. The Kernel authorizes. The Runtime executes.
 
+<p align="center"><img src="assets/brand/authorization-flow.svg" width="1000" alt="Providers propose, AegisAI Kernel authorizes, SeaAI Runtime executes"></p>
+
+[![NIST AI RMF](https://img.shields.io/badge/Reference-NIST%20AI%20RMF-164e63?style=flat-square)](compliance/nist/README.md)
+[![CSA](https://img.shields.io/badge/Reference-CSA-164e63?style=flat-square)](compliance/csa/README.md)
+[![Security](https://img.shields.io/badge/Policy-Security-334155?style=flat-square)](SECURITY.md)
+[![Human review](https://img.shields.io/badge/Changes-Human%20Review-334155?style=flat-square)](CONTRIBUTING.md)
+
 ## Projects
 
 <img src="assets/brand/aegisai-origin.png" width="72" alt="AegisAI">
 
 **AegisAI** — vendor-neutral policy, identity, authorization and audit architecture.
+
+<img src="assets/brand/aegisai-kernel.png" width="72" alt="Kernel architecture">
 
 **SeaAI** — runtime and orchestration research, subject to Kernel authorization.
 
