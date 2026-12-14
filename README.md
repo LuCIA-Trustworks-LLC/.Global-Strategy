@@ -1,3 +1,30 @@
+<div align="center">
+
+# LuCIA Trustworks, LLC.
+
+### AegisAI × SeaAI
+
+**Built for the space between trust and autonomy.**
+
+![Research and Development](https://img.shields.io/badge/STATUS-RESEARCH%20%26%20DEVELOPMENT-0b2039?style=for-the-badge)
+![Zero Trust Design](https://img.shields.io/badge/DESIGN-ZERO%20TRUST-087e9c?style=for-the-badge)
+![Human Accountability](https://img.shields.io/badge/GOVERNANCE-HUMAN%20ACCOUNTABILITY-0b2039?style=for-the-badge)
+
+[Risk Management](risk-management/README.md) · [NIST](compliance/nist/README.md) · [CSA](compliance/csa/README.md) · [Security](SECURITY.md)
+
+</div>
+
+> Providers propose. The Kernel authorizes. The Runtime executes.
+
+| AegisAI | SeaAI |
+| --- | --- |
+| Authorization architecture and execution governance | Agent orchestration research |
+| Policy, identity, grants and audit | Provider-neutral integration |
+
+Research and development. Framework references are not certifications or endorsements.
+
+---
+
 ## Start Here — Risk and Governance
 
 - [Risk Management](risk-management/README.md)
