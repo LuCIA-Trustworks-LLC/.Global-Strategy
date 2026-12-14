@@ -5,18 +5,12 @@
 </p>
 
 <p align="center">
-  <strong>参照規格</strong> ·
-  <a href="https://www.iso.org/standard/42001">ISO/IEC 42001:2023</a>
-  <br>
-  AIマネジメントシステム
+  <a href="https://www.aicpa-cima.com/"><img src="https://img.shields.io/badge/SOC%202-Control%20Reference-2563a6?style=flat-square" alt="SOC 2 — Control Reference"></a>
+  <a href="https://www.iso.org/standard/42001"><img src="https://img.shields.io/badge/ISO%2FIEC%2042001-Framework%20Reference-2563a6?style=flat-square" alt="ISO/IEC 42001 — Framework Reference"></a>
+  <a href="https://www.nist.gov/itl/ai-risk-management-framework"><img src="https://img.shields.io/badge/NIST-AI%20RMF-2563a6?style=flat-square" alt="NIST AI RMF"></a>
 </p>
 
-<p align="center">
-  <img src="./legal/IMG_8281.PNG"
-       alt="ISO/IEC 42001:2023 認証マーク"
-       width="180">
-</p>
-
+<p align="center"><sub>References only. These badges do not represent certification, attestation, endorsement, or verified compliance of LuCIA Trustworks, LLC., AegisAI, or SeaAI.</sub></p>
 
 [![PyPI - Python Version](https://img.shields.io/pypi/pyversions/aws-sam-translator?label=Python)](https://pypi.org/project/aws-sam-translator/)
 [![](https://img.shields.io/github/v/release/swift-server/swift-openapi-async-http-client)](https://github.com/swift-server/swift-openapi-async-http-client/releases)
