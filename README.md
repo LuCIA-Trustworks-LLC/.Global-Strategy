@@ -132,6 +132,10 @@ All changes use a pull request. Security-, governance-, license-, or authorizati
 
 --------------
 
+
+
+
+
 # <h1 align="center">AegisAI&nbsp; <img src="./AegisAl-origin.PNG" alt="" width="56" align="middle"></h1>
 
 ### Built for the space between trust and autonomy.
