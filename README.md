@@ -134,6 +134,7 @@ All changes use a pull request. Security-, governance-, license-, or authorizati
 
 
 
+![LuCIA Trustworks, LLC. — Privacy & Data Governance](./A26F74D0-D7AD-41CB-94A0-0D01EAEC732B.PNG)
 
 
 # <h1 align="center">AegisAI&nbsp; <img src="./AegisAl-origin.PNG" alt="" width="56" align="middle"></h1>
