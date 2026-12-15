@@ -1,0 +1,202 @@
+## The Value of STAR for AI
+
+- By Stakeholder Group
+
+● The Cloud Security Alliance’s STAR for AI program is an extension of the world’s most widely
+adopted cloud assurance program. 
+
+● STAR for AI is built on the AI Controls Matrix (AICM), which
+preserves all controls of the Cloud Controls Matrix (CCM) and adds a set of AI-specific controls covering
+risks unique to AI systems, including adversarial inputs, data poisoning, model integrity, explainability,
+human oversight, and AI supply chain transparency.
+
+
+## The STAR for AI program retains the familiar two-level
+
+● structure of STAR: 
+
+- Level 1 self-assessment, supported by the AI-CAIQ questionnaire, and Level 2
+third-party assessment, available through Certification (combinations of ISO/IEC 27001:2022, ISO/IEC
+42001:2023, and AICM) and Attestation (SOC 2 and AICM).
+
+● STAR for AI provides the first vendor-neutral, internationally recognized assurance pathway
+dedicated to AI systems. 
+
+● It enables organizations developing or consuming AI to demonstrate and
+verify responsible AI practices using the same trusted assurance ecosystem already established for cloud.
+
+● This document provides dedicated guidance on the added value of the program for each of the
+seven stakeholder groups it serves.
+
+
+## AI Service Providers
+
+●AI service providers include organizations performing one or more of the AICM roles of
+Application Provider, Model Provider, and Orchestrated Service Provider. 
+
+● A single organization
+commonly performs multiple of these roles simultaneously, for example when self-hosting an
+open-weight model. 
+
+● STAR for AI provides this group with a structured and recognized way to demonstrate
+their AI security and safety postures. STAR for AI allows these organizations to:
+
+● Differentiate in a market in which customers and regulators are actively seeking evidence of
+responsible AI practices. 
+
+● Organizations can list their AI services in the STAR Registry alongside
+the established cloud assurance ecosystem.
+
+● Reduce questionnaire fatigue by responding to a single AICM-aligned assessment that
+addresses the AI-specific concerns of multiple customers and regulators.
+
+● Reuse existing CCM-based controls and STAR submissions as the baseline, and address only the
+delta introduced by the AI-specific controls, lowering the cost and time of the transition.
+
+● Strengthen internal AI governance by adopting the AICM as a unified framework that maps to
+ISO/IEC 42001 (complemented by ISO/IEC 27001), NIST AI 600-1, NIST AI RMF, and BSI AIC4.
+
+
+## AI Customers
+
+● AI customers are enterprises, public sector entities, and individuals that procure or consume AI
+services. The AICM identifies the AI Customer as a distinct stakeholder role with its own control
+responsibilities, including governance, acceptable use, procurement controls, and personnel training.
+STAR for AI allows these organizations to:
+
+● Conduct AI-specific procurement due diligence using a standardized source of evidence.
+
+● Compare AI services on a like-for-like basis against the AICM, including AI-specific controls that
+conventional security assessments do not cover.
+
+● Demonstrate to internal stakeholders, regulators, and customers that AI services in use have been
+assessed against an internationally recognized assurance benchmark.
+
+● Discharge the AI Customer responsibilities defined in the AICM (such as acceptable use of AI
+services and AI competency training) using guidance and reference controls from the same
+framework that providers are assessed against.
+
+
+## Auditors
+
+● Auditors include third-party assessors, internal auditors, and consultants delivering AI
+assurance engagements. 
+
+● STAR for AI introduces a dedicated audit pathway that builds on existing
+STAR audit competencies and on professional credentials such as the STAR AI Controls Auditor training,
+Certificate of Cloud Security Knowledge (CCSK), and accompanying AICM Auditing Guidelines. STAR for
+AI allows these auditors to:
+
+● Extend an existing STAR auditor practice into AI assurance using the same four-stage
+methodology (control overview, threat mapping, evidence collection, validation) applied across
+the nine AI-relevant AICM domains.
+
+● Differentiate services with a recognized credential covering AI audit techniques, including
+adversarial testing review, model integrity verification, and AI Bill of Materials assessment.
+
+● Apply consistent audit procedures across stakeholder roles (Application Provider, Model
+Provider, Orchestrated Service Provider, AI Customer) within a single engagement.
+
+● Access an active research and guidance pipeline maintained by CSA, ensuring audit
+techniques keep pace with a rapidly evolving AI threat landscape
+
+
+## Regulators
+
+● National regulators, sector-specific authorities, and supranational bodies face the challenge of
+supervising a rapidly expanding AI service market while regulatory frameworks such as the EU AI Act, the
+NIST AI Risk Management Framework, and ISO/IEC 42001 mature in parallel. STAR for AI allows these
+organizations to:
+
+● Reference an independent, vendor-neutral assurance benchmark aligned with the EU AI Act,
+NIST AI RMF, ISO/IEC 42001, and BSI AIC4, reducing the need to develop bespoke assurance
+criteria.
+
+● Use the STAR Registry as a public source of comparable AI assurance disclosures across
+providers and jurisdictions.
+
+●Leverage the AICM as a common control language that supports cross-border recognition and
+coordinated supervision.
+
+● Engage with CSA through the STAR Extended model where additional region-specific or
+sector-specific requirements need to be incorporated into the assurance program.
+
+
+## Trusted Cloud Consultants and Advisory Firms
+
+● Advisory and implementation firms support providers and customers in achieving and
+maintaining STAR alignment. STAR for AI extends this advisory market into AI assurance and
+governance. STAR for AI allows these organizations to:
+
+● Expand existing STAR advisory practices to address AI-specific risks and the AICM, building
+on established CCM expertise rather than starting from scratch.
+
+● Help client organizations scope their applicable AICM stakeholder roles, conduct gap
+assessments against AI-specific controls, and prepare for Level 1 or Level 2 engagements.
+
+● Support clients in developing the new evidence categories introduced by the AICM,
+including AI Impact Assessments, model documentation, AI Bills of Materials, and adversarial
+testing records.
+
+● Align consulting deliverables with a recognized industry framework, increasing client
+confidence and reducing duplication with downstream audit work.
+
+
+## STAR Enabled Solution Vendors
+
+● Technology vendors whose products embed CCM and CAIQ to automate or streamline cloud
+assurance can extend their offerings to the AICM and AI-CAIQ, enabling a modern approach to AI
+assurance. 
+
+● gSTAR for AI allows these organizations to:
+
+●vAddress an emerging market for AI governance, risk, and compliance tooling by aligning
+to the AICM and AI-CAIQ.
+
+● Automate AI-specific assurance activities such as continuous monitoring of guardrail
+effectiveness, model integrity verification, AI Bill of Materials maintenance, and adversarial
+testing evidence collection.
+
+●Integrate with the STAR Registry through the existing STAR API ecosystem to support
+continuous publication of AI assurance evidence.
+
+● Maintain consistency with the broader STAR ecosystem so that customers can adopt unified
+tooling for both cloud and AI assurance.
+
+
+## Governments, Industries, and Consortia
+
+● Governments, industry associations, and sector consortia that establish or operate cloud and
+AI assurance schemes can leverage the STAR for AI Extended model, which delivers STAR components
+in a customized configuration. 
+
+●bSTAR for AI Extended allows these organizations to:
+
+● Adopt a mature, internationally recognized AI assurance framework as the foundation of a
+region-specific or sector-specific scheme, avoiding the cost of building one from scratch.
+
+● Customize the AICM and the STAR for AI assessment portfolio to reflect local regulatory,
+linguistic, or sector-specific requirements while retaining global compatibility.
+
+● Promote interoperability and mutual recognition with other jurisdictions and sectors that
+adopt STAR for AI, supporting cross-border trust in AI services.
+
+● Benefit from CSA’s ongoing research, threat intelligence, and framework updates
+without sustaining the underlying program independently.
+
+
+## Next Steps
+
+● Each stakeholder group can begin engaging with STAR for AI by reviewing the AICM, AI-CAIQ, and STAR
+to STAR for AI Transition Guidance. 
+
+● Organizations holding STAR Level 1 or Level 2 are well-positioned to
+extend their existing assurance posture incrementally, focusing on the AI-specific controls of the AICM.
+
+
+## Next Steps
+
+● Each stakeholder group can begin engaging with STAR for AI by reviewing the AICM, AI-CAIQ, and STAR
+to STAR for AI Transition Guidance. Organizations holding STAR Level 1 or Level 2 are well-positioned to
+extend their existing assurance posture incrementally, focusing on the AI-specific controls of the AICM.
+
