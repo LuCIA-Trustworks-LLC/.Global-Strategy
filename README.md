@@ -1,7 +1,7 @@
 <p align="center">
   <img src="./assets/LuCIA%20Trustworks%20%E3%83%95%E3%82%9A%E3%83%A9%E3%82%A4%E3%83%8F%E3%82%99%E3%82%B7%E3%83%BC%E3%81%A8%E3%83%86%E3%82%99%E3%83%BC%E3%82%BF%E3%82%AB%E3%82%99%E3%83%8F%E3%82%99%E3%83%8A%E3%83%B3%E3%82%B9%28%E3%83%95%E3%82%9A%E3%83%AD%E3%83%B3%E3%83%95%E3%82%9A%E3%83%88%E3%81%AA%E3%81%97%29.png"
        alt="LuCIA Trustworks, LLC. — Privacy & Data Governance"
-       width="1000">
+       width="auto">
 </p>
 
 <p align="center">
