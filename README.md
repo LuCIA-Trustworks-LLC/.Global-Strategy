@@ -400,15 +400,6 @@ LuCIA Trustworks, LLC. の企業統治、AIガバナンス、セキュリティ�
 | [Apple開発環境](technology/apple/APPLE-SWIFT-XCODE-BOUNDARY.md) | Swift・Xcodeの適用範囲 |
 | [Firebase採用基準](technology/firebase/FIREBASE-ADOPTION-GATE.md) | Firebaseを導入する場合の審査項目 |
 
-### Microsoft
-
-> [!WARNING]
-> **Microsoft Partner Listing**
->
-> As of fiscal year 2024, LuCIA Trustworks, LLC (“LTL”) has no record of being registered as a Microsoft business partner or of participating in any Microsoft startup support program or similar partnership.
->
-> Please verify the listing with the appropriate Microsoft department or representative and remove it immediately.
-
 
 ## Changes to policies are managed in a way that allows for the tracking of the reasons for the changes, their impact, and the records of their approval.
 
