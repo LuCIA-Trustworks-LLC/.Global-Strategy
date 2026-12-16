@@ -197,17 +197,211 @@ Models, vendors, tools, and execution environments may propose actions—but non
 
 ```text
 AegisAI
+│
 ├── Kernel
-│   ├── Policy
+│   ├── Policy Engine
 │   ├── Authorization
+│   │   ├── Authorization Request
+│   │   ├── Authorization Decision
+│   │   ├── Authorization Grant
+│   │   └── Grant State Machine
 │   ├── Identity
-│   └── Audit
+│   ├── Trust Management
+│   ├── Cryptographic Evidence
+│   ├── Audit
+│   └── Human Approval
+│
+├── SeaAI
+│   ├── Orchestration
+│   ├── Agent Management
+│   │   ├── Soll
+│   │   ├── Astra
+│   │   ├── Luna
+│   │   └── External Agents
+│   ├── Task Distribution
+│   ├── Agent Communication
+│   ├── Session Management
+│   └── Human Interaction
+│
 ├── Runtime
-│   └── Soll
-├── Adapters
-├── MCP
+│   ├── Execution Engine
+│   ├── Runtime Execution Request
+│   ├── Sandbox
+│   ├── Resource Management
+│   ├── Isolation
+│   ├── Recovery
+│   └── Execution Lifecycle
+│
+├── Provider Adapters
+│   ├── OpenAI
+│   ├── Anthropic
+│   ├── Google
+│   ├── AWS
+│   ├── Microsoft
+│   ├── Apple
+│   ├── NVIDIA
+│   ├── AMD
+│   ├── Oracle
+│   ├── Cloudflare
+│   └── Ollama
+│
+├── Model Infrastructure
+│   ├── Cloud Inference
+│   ├── Local Inference
+│   ├── Distributed Inference
+│   ├── vLLM
+│   ├── MLX
+│   ├── Core ML
+│   ├── NVIDIA NIM
+│   ├── ONNX Runtime
+│   ├── GPU / NPU / CPU
+│   └── Model Registry
+│
+├── Knowledge Infrastructure
+│   ├── RAG
+│   ├── Vector Database
+│   ├── Embeddings
+│   ├── Reranking
+│   ├── Knowledge Graph
+│   ├── Document Intelligence
+│   ├── Agent Memory
+│   ├── Knowledge Validation
+│   └── Data Provenance
+│
+├── Protocols & Connectivity
+│   ├── MCP
+│   │   ├── Client
+│   │   ├── Server
+│   │   ├── Gateway
+│   │   └── Secure Tunnel
+│   ├── REST API
+│   ├── WebSocket
+│   ├── Webhook
+│   ├── A2A
+│   └── OpenAPI
+│
+├── Security
+│   ├── Zero Trust
+│   ├── Access Control
+│   ├── Secrets Management
+│   ├── Encryption
+│   ├── Data Loss Prevention
+│   ├── Prompt Injection Defense
+│   ├── Supply Chain Security
+│   ├── Vulnerability Management
+│   ├── Threat Detection
+│   └── Incident Response
+│
+├── Governance
+│   ├── Human Oversight
+│   ├── Accountability
+│   ├── AI Ethics
+│   ├── Model Governance
+│   ├── Data Governance
+│   └── Policy Management
+│
+├── Compliance
+│   ├── NIST
+│   │   ├── AI RMF
+│   │   ├── CSF 2.0
+│   │   ├── SP 800-207
+│   │   ├── SP 800-218A
+│   │   └── NICE
+│   ├── CSA
+│   │   ├── CCM
+│   │   ├── CAIQ
+│   │   ├── AICM
+│   │   ├── AI-CAIQ
+│   │   └── STAR for AI
+│   ├── ISO
+│   │   ├── ISO/IEC 42001
+│   │   └── ISO/IEC 27001
+│   ├── SOC 2
+│   ├── EU AI Act
+│   └── BSI AI C4
+│
+├── Risk Management
+│   ├── AI Risk
+│   ├── Operational Risk
+│   ├── Third-Party Risk
+│   ├── Privacy Risk
+│   └── Risk Assessment
+│
+├── Observability
+│   ├── Logging
+│   ├── Metrics
+│   ├── Distributed Tracing
+│   ├── Agent Monitoring
+│   ├── Token Usage
+│   ├── Latency
+│   ├── Cost Management
+│   └── Performance Evaluation
+│
+├── Infrastructure
+│   ├── Docker
+│   ├── Kubernetes
+│   ├── Cloudflare Workers
+│   ├── Edge Computing
+│   ├── Virtualization
+│   ├── Storage
+│   └── Network
+│
+├── Software Supply Chain
+│   ├── GitHub Actions
+│   ├── CI/CD
+│   ├── SBOM
+│   ├── Artifact Signing
+│   ├── Dependency Management
+│   └── Security Scanning
+│
+├── Administration
+│   ├── Management Console
+│   ├── Organization
+│   ├── Tenant Management
+│   ├── User Management
+│   ├── Role Management
+│   └── Billing
+│
+├── License
+│   ├── Vendor Agreements
+│   ├── Partner Agreements
+│   ├── Open Source Licenses
+│   └── Intellectual Property
+│
 └── Config
+    ├── AegisAI Canonical Configuration
+    ├── Provider Configuration
+    ├── Runtime Configuration
+    ├── Security Configuration
+    ├── Policy Configuration
+    └── Environment Configuration
 ```
+
+
+``` mermaid
+
+flowchart TD
+    A["Human Authority"] --> B["SeaAI Orchestration"]
+    B --> C["Multi-Agent Intelligence"]
+    C --> D["Provider Adapters"]
+    D --> E["AegisAI Kernel"]
+    E --> F["Policy & Identity"]
+    F --> G["Authorization Grant"]
+    G --> H["Secure Runtime"]
+    H --> I["Sandbox Execution"]
+    I --> J["Cryptographic Evidence"]
+    J --> K["Audit & Governance"]
+
+    style A fill:#172554,color:#fff
+    style B fill:#00665d,color:#fff
+    style C fill:#312e81,color:#fff
+    style E fill:#005c85,color:#fff,stroke:#00e5ff,stroke-width:3px
+    style G fill:#453488,color:#fff
+    style H fill:#00665d,color:#fff
+    style J fill:#18375a,color:#fff
+    style K fill:#172554,color:#fff
+```
+
 
 | Layer | Responsibility |
 | --- | --- |
