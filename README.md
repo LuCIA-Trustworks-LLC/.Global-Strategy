@@ -115,6 +115,27 @@ All changes use a pull request. Security-, governance-, license-, or authorizati
 
 ## © 2026 AegisAI Project · © 2026 SeaAI Project · LuCIA Trustworks, LLC
 
+## AI Security Architecture
+
+```mermaid
+flowchart TD
+    A["Multi-Provider Intelligence"] --> B["Provider Adapters"]
+    B --> C["AegisAI Kernel"]
+    C --> D["Policy Engine"]
+    C --> E["Authorization"]
+    C --> F["Identity"]
+    E --> G["Authorization Grant"]
+    G --> H["SeaAI Runtime"]
+    H --> I["Agent Execution"]
+    I --> J["Cryptographic Evidence"]
+    J --> K["Audit & Governance"]
+
+    style A fill:#101c38,color:#fff
+    style C fill:#005c85,color:#fff,stroke:#00e5ff
+    style G fill:#453488,color:#fff
+    style H fill:#00665d,color:#fff
+    style J fill:#18375a,color:#fff
+```
 
 - LuCIA Trustworks, LLC.logo  © 2026 by LuCIA Trustworks, LLC. is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International. To view a copy of this license, visit https://creativecommons.org/licenses/by-nc-sa/4.0/
 
