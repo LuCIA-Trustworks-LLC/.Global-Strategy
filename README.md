@@ -17,7 +17,7 @@
        width="180">
 </p>
 
-<img width="50" src="https://raw.githubusercontent.com/LuCIA-Trustworks-LLC/.Global-Strategy/refs/heads/main/NIST-CSF_gov.%E8%AA%8D%E8%A8%BC.WEBP">
+<img width="60" src="https://raw.githubusercontent.com/LuCIA-Trustworks-LLC/.Global-Strategy/refs/heads/main/NIST-CSF_gov.%E8%AA%8D%E8%A8%BC.WEBP">
 
 [![PkgGoDev](https://img.shields.io/badge/go.dev-docs-007d9c?style=flat-square&logo=go&logoColor=white)](https://pkg.go.dev/github.com/docker/compose/v5)
 [![PyPI - Python Version](https://img.shields.io/pypi/pyversions/aws-sam-translator?label=Python)](https://pypi.org/project/aws-sam-translator/)
@@ -30,6 +30,13 @@
 > **Caveat**
 >
 > Please pay attention to the [NIST Copyright and Disclaimer](https://www.nist.gov/copyrights-disclaimers).
+
+<p align="center">
+
+<img width="auto" src="https://raw.githubusercontent.com/LuCIA-Trustworks-LLC/.Global-Strategy/refs/heads/main/assets/LuCIA%20Trustworks%20AI%20LOGOPNG.PNG">
+
+</p>
+
 
 ## LuCIA Trustworks — Global Strategy " Supported by Omdia. "
 
@@ -382,5 +389,139 @@ LuCIA Trustworks, LLC. の企業統治、AIガバナンス、セキュリティ�
 > Please verify the listing with the appropriate Microsoft department or representative and remove it immediately.
 
 
-方針の変更は、変更理由と影響、承認記録を追跡できる形で管理します。
+## Changes to policies are managed in a way that allows for the tracking of the reasons for the changes, their impact, and the records of their approval.
+
+## Overview of the Virtualization framework
+
+The Virtualization framework provides high-level APIs for creating and managing virtual machines on Apple silicon and Intel-based Mac computers. It allows developers to boot and run macOS and Linux-based operating systems in custom environments defined entirely through code. To use the framework, apps must include the `com.apple.security.virtualization` entitlement.
+
+- [Virtualization](https://developer.apple.com/documentation/virtualization)
+- [VZVirtualMachineConfiguration](https://developer.apple.com/documentation/virtualization/vzvirtualmachineconfiguration)
+
+## Core configuration and virtual machine management
+
+Configuring a virtual machine starts with creating a `VZVirtualMachineConfiguration` object, which defines system attributes like CPU count, memory size, boot loaders, and hardware devices. After building and validating the configuration, a `VZVirtualMachine` instance is created to manage the execution state and lifecycle of the virtual environment. Graphical interfaces can be displayed using `VZVirtualMachineView` to render and interact with the guest operating system inside a standard window.
+
+- [Virtualization](https://developer.apple.com/documentation/virtualization)
+- [VZVirtualMachineConfiguration](https://developer.apple.com/documentation/virtualization/vzvirtualmachineconfiguration)
+- [Create macOS or Linux virtual machines](https://developer.apple.com/videos/play/wwdc2022/10002)
+
+The following Swift code demonstrates how to initialize a basic virtual machine configuration with custom CPU counts and memory allocation:
+
+```swift
+let configuration = VZVirtualMachineConfiguration()
+configuration.cpuCount = 4
+configuration.memorySize = 4 * 1024 * 1024 * 1024
+configuration.bootLoader = VZEFIBootLoader()
+
+try configuration.validate()
+let virtualMachine = VZVirtualMachine(configuration: configuration)
+```
+
+
+- [VZVirtualMachineConfiguration](https://developer.apple.com/documentation/virtualization/vzvirtualmachineconfiguration)
+- [Create macOS or Linux virtual machines](https://developer.apple.com/videos/play/wwdc2022/10002)
+
+## Running macOS and Linux guests
+
+The Virtualization framework supports different operating system guests, each requiring specific setup paths and platform configurations. When targeting macOS on Apple silicon, developers utilize restore images, hardware models, auxiliary storage, and specialized installers. When targeting Linux, configurations can incorporate features such as EFI boot loaders, Virtio graphics, network attachments, and Rosetta 2 integration for x86-64 binary translation.
+
+- [Virtualization](https://developer.apple.com/documentation/virtualization)
+- [Create macOS or Linux virtual machines](https://developer.apple.com/videos/play/wwdc2022/10002)
+- [Virtualize macOS on a Mac](https://developer.apple.com/documentation/virtualization/virtualize-macos-on-a-mac)
+
+## Advanced features and modern workflows
+
+Recent updates to the Virtualization framework introduce powerful capabilities designed to improve desktop experiences, automation, and performance:
+
+- Resizable display handling via 
+`automaticallyReconfiguresDisplay`.
+- State serialization and restoration using `saveMachineState` and `restoreMachineState` APIs.
+
+- Automated macOS guest provisioning through user account configuration options on first boot.
+
+- Hardware accessory passthrough using the Accessory Access framework and `VZUSBPassthroughDeviceConfiguration`.
+- Efficient sparse disk management and stacked overlays via the DiskImageKit framework.
+
+These additions allow developers to build seamless workflows ranging from continuous integration environments to feature-rich virtual desktop applications.
+
+- [Create seamless experiences with Virtualization](https://developer.apple.com/videos/play/wwdc2023/10007)
+
+- [Expand the capabilities of your Virtualization app](https://developer.apple.com/videos/play/wwdc2026/224)
+
+
+検索 - Apple Developer
+
+
+
+<!--
+{
+  "availability" : [
+    "iOS: 26.4.0 -",
+    "iPadOS: 26.4.0 -",
+    "macCatalyst: 26.4.0 -",
+    "macOS: 26.4.0 -",
+    "tvOS: 26.4.0 -",
+    "visionOS: 26.4.0 -",
+    "watchOS: 26.4.0 -"
+  ],
+  "documentType" : "symbol",
+  "framework" : "BundleResources",
+  "identifier" : "/documentation/BundleResources/Information-Property-List/NSRequiresNIAPTLSPackageVersion",
+  "metadataVersion" : "0.1.0",
+  "role" : "Property List Key",
+  "symbol" : {
+    "kind" : "Property List Key",
+    "modules" : [
+      "Bundle Resources"
+    ],
+    "preciseIdentifier" : "plist:Information_Property_List.NSRequiresNIAPTLSPackageVersion"
+  },
+  "title" : "NSRequiresNIAPTLSPackageVersion"
+}
+-->
+
+# NSRequiresNIAPTLSPackageVersion
+
+A string that indicates the version to use for the NIAP Functional Package for TLS.
+
+## Discussion
+
+App Transport Security (ATS) allows you to further restrict default TLS client behavior to help meet requirements outlined by the United States government’s National Information Assurance Partnership (NIAP) Functional Package for Transport Layer Security.
+
+This compliance mode is opt-in only and provides additional options to help developers create NIAP-compliant modes of operations for their apps.
+
+The value of this key is a string, which can have the following values:
+
+- `none`: Apply no additional requirements. This value results in the default ATS behavior.
+
+- `FCP_v2.1`: Make your default client connections enforce additional requirements (described below) as specified in the [Functional Package for Transport Layer Security (TLS) Version 2.1](https://www.niap-ccevs.org/static_html/protection-profile/519/PKG_TLS_V2.1.html).
+
+- `recommended`: Use the recommended version of the NIAP functional package for the operating system version your app is running on. Currently, this is equivalent to `FCP_v2.1`.
+
+The `FCP_v2.1` value adds the following requirements on top of standard ATS:
+
+- The client offers the same TLS 1.3 ciphersuites as the default ATS policy. For TLS 1.2, the client offers only perfect forward secret (using ECDHE), AES-GCM ciphersuites with a SHA-256 or greater pseudorandom function (PRF).
+
+- The client no longer offers the signature algorithm `rsa_pkcs15_sha1`, as specified in [FCS_TLSC_EXT.1.4](https://www.niap-ccevs.org/static_html/protection-profile/519/PKG_TLS_V2.1.html#FCS_TLSC_EXT.1.4).
+
+- The server’s certificate signature  must use a signature algorithm offered in the client hello, as defined in [RFC 8446 Section 4.2.3](https://datatracker.ietf.org/doc/html/rfc8446#section-4.2.3) and [RFC 5246 Section 7.4.2](https://datatracker.ietf.org/doc/html/rfc5246#section-7.4.2).
+
+- TLS 1.2 connections must negotiate the Extended Master Secret extension, as specified in [RFC 7627](https://datatracker.ietf.org/doc/html/rfc7627).
+
+Use this key to opt in to the compliance behavior globally, as shown in the following example.
+
+```xml
+<key>NSAppTransportSecurity</key>
+<dict>
+    <key>NSRequiresNIAPTLSPackageVersion</key>
+    <string>FCP_v2.1</string>
+</dict>
+```
+
+You can use the [`NSExceptionRequiresNIAPTLSPackageVersion`](/documentation/BundleResources/Information-Property-List/NSExceptionRequiresNIAPTLSPackageVersion) key within the [`NSExceptionDomains`](/documentation/BundleResources/Information-Property-List/NSAppTransportSecurity/NSExceptionDomains) dictionary to carve out behavior exceptions for specific domains.
+
+---
+
+Copyright &copy; 2026 Apple Inc. All rights reserved. | [Terms of Use](https://www.apple.com/legal/internet-services/terms/site.html) | [Privacy Policy](https://www.apple.com/privacy/privacy-policy)
 
