@@ -64,7 +64,6 @@ This repository defines how people, AI agents, software, evidence, and standards
 5. Human or AI work instructions
 6. Tool and model suggestions
 
-
 No AI system, provider, model, plugin, or tool may promote itself above this order.
 
 
@@ -111,7 +110,7 @@ All changes use a pull request. Security-, governance-, license-, or authorizati
 - Cloud Security Alliance: https://cloudsecurityalliance.org/
 - ISO/IEC JTC 1/SC 42: https://www.iso.org/committee/6794475.html
 
-
+<img width="auto" src="https://raw.githubusercontent.com/LuCIA-Trustworks-LLC/.Global-Strategy/refs/heads/main/assets/Business-images/46DACB1A-303E-4C5A-83B4-D826994E34B7.PNG">
 
 ## © 2026 AegisAI Project · © 2026 SeaAI Project · LuCIA Trustworks, LLC
 
