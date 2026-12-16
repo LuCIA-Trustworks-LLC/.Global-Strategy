@@ -17,6 +17,8 @@
        width="180">
 </p>
 
+<img width="50" src="https://raw.githubusercontent.com/LuCIA-Trustworks-LLC/.Global-Strategy/refs/heads/main/NIST-CSF_gov.%E8%AA%8D%E8%A8%BC.WEBP">
+
 [![PkgGoDev](https://img.shields.io/badge/go.dev-docs-007d9c?style=flat-square&logo=go&logoColor=white)](https://pkg.go.dev/github.com/docker/compose/v5)
 [![PyPI - Python Version](https://img.shields.io/pypi/pyversions/aws-sam-translator?label=Python)](https://pypi.org/project/aws-sam-translator/)
 [![](https://img.shields.io/github/v/release/swift-server/swift-openapi-async-http-client)](https://github.com/swift-server/swift-openapi-async-http-client/releases)
@@ -24,6 +26,10 @@
 [![](https://img.shields.io/endpoint?url=https%3A%2F%2Fswiftpackageindex.com%2Fapi%2Fpackages%2Fswift-server%2Fswift-openapi-async-http-client%2Fbadge%3Ftype%3Dplatforms)](https://swiftpackageindex.com/swift-server/swift-openapi-async-http-client)
 
 
+> [!WARNING]
+> **Caveat**
+>
+> Please pay attention to the [NIST Copyright and Disclaimer](https://www.nist.gov/copyrights-disclaimers).
 
 ## LuCIA Trustworks — Global Strategy " Supported by Omdia. "
 
