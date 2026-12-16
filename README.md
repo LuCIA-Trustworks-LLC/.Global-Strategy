@@ -12,12 +12,12 @@
 </p>
 
 <p align="center">
-  <img src="./legal/IMG_8281.PNG"
+  <img src="./assets/images/IMG_8281.PNG"
        alt="ISO/IEC 42001:2023 認証マーク"
        width="180">
 </p>
 
-<img width="60" src="https://raw.githubusercontent.com/LuCIA-Trustworks-LLC/.Global-Strategy/refs/heads/main/NIST-CSF_gov.%E8%AA%8D%E8%A8%BC.WEBP">
+<img width="60" src="https://raw.githubusercontent.com/LuCIA-Trustworks-LLC/.Global-Strategy/refs/heads/main/assets/images/NIST-CSF_gov.%E8%AA%8D%E8%A8%BC.WEBP">
 
 [![PkgGoDev](https://img.shields.io/badge/go.dev-docs-007d9c?style=flat-square&logo=go&logoColor=white)](https://pkg.go.dev/github.com/docker/compose/v5)
 [![PyPI - Python Version](https://img.shields.io/pypi/pyversions/aws-sam-translator?label=Python)](https://pypi.org/project/aws-sam-translator/)
@@ -147,10 +147,10 @@ All changes use a pull request. Security-, governance-, license-, or authorizati
 
 
 
-![LuCIA Trustworks, LLC. — Privacy & Data Governance](./A26F74D0-D7AD-41CB-94A0-0D01EAEC732B.PNG)
+![LuCIA Trustworks, LLC. — Privacy & Data Governance](./assets/images/A26F74D0-D7AD-41CB-94A0-0D01EAEC732B.PNG)
 
 
-# <h1 align="center">AegisAI&nbsp; <img src="./AegisAl-origin.PNG" alt="" width="56" align="middle"></h1>
+# <h1 align="center">AegisAI&nbsp; <img src="./assets/images/AegisAl-origin.PNG" alt="" width="56" align="middle"></h1>
 
 ### Built for the space between trust and autonomy.
 
