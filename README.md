@@ -156,7 +156,7 @@ flowchart TD
 <div align="center">
 
 
-## Docker パートナー向け公式資料
+## Docker パートナー向け公式資料 <img width="160" src="https://raw.githubusercontent.com/LuCIA-Trustworks-LLC/.Global-Strategy/refs/heads/main/assets/Business-images/docker-logo-blue.png">
 
 | 文書 | Docker公式PDF |
 | --- | --- |
