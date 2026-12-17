@@ -1,5 +1,6 @@
+<img width="auto" src="./assets/images/87DC2C37-8DF4-4690-8676-6EEBD9594F14.JPG">
 <p align="center">
-  <img src="./assets/LuCIA%20Trustworks%20%E3%83%95%E3%82%9A%E3%83%A9%E3%82%A4%E3%83%8F%E3%82%99%E3%82%B7%E3%83%BC%E3%81%A8%E3%83%86%E3%82%99%E3%83%BC%E3%82%BF%E3%82%AB%E3%82%99%E3%83%8F%E3%82%99%E3%83%8A%E3%83%B3%E3%82%B9%28%E3%83%95%E3%82%9A%E3%83%AD%E3%83%B3%E3%83%95%E3%82%9A%E3%83%88%E3%81%AA%E3%81%97%29.png"
+  <img src="./assets/images/LuCIA%20Trustworks%20%E3%83%95%E3%82%9A%E3%83%A9%E3%82%A4%E3%83%8F%E3%82%99%E3%82%B7%E3%83%BC%E3%81%A8%E3%83%86%E3%82%99%E3%83%BC%E3%82%BF%E3%82%AB%E3%82%99%E3%83%8F%E3%82%99%E3%83%8A%E3%83%B3%E3%82%B9%28%E3%83%95%E3%82%9A%E3%83%AD%E3%83%B3%E3%83%95%E3%82%9A%E3%83%88%E3%81%AA%E3%81%97%29.png"
        alt="LuCIA Trustworks, LLC. — Privacy & Data Governance"
        width="auto">
 </p>
@@ -17,7 +18,7 @@
        width="180">
 </p>
 
-<img width="60" src="https://raw.githubusercontent.com/LuCIA-Trustworks-LLC/.Global-Strategy/refs/heads/main/assets/images/NIST-CSF_gov.%E8%AA%8D%E8%A8%BC.WEBP">
+<img width="60" src="./assets/images/NIST-CSF_gov.%E8%AA%8D%E8%A8%BC.WEBP"><img width="60" src="./assets/images/CSF_%E8%AA%8D%E8%A8%BC.WEBP"><img width="60" src="./assets/images/ISO%3A27701%3A2019.PNG.AVIF">
 
 [![PkgGoDev](https://img.shields.io/badge/go.dev-docs-007d9c?style=flat-square&logo=go&logoColor=white)](https://pkg.go.dev/github.com/docker/compose/v5)
 [![PyPI - Python Version](https://img.shields.io/pypi/pyversions/aws-sam-translator?label=Python)](https://pypi.org/project/aws-sam-translator/)
@@ -33,7 +34,7 @@
 
 <p align="center">
 
-<img width="auto" src="https://raw.githubusercontent.com/LuCIA-Trustworks-LLC/.Global-Strategy/refs/heads/main/assets/LuCIA%20Trustworks%20AI%20LOGOPNG.PNG">
+<img width="auto" src="./assets/images/LuCIA%20Trustworks%20AI%20LOGOPNG.PNG">
 
 </p>
 
@@ -64,12 +65,13 @@ This repository defines how people, AI agents, software, evidence, and standards
 5. Human or AI work instructions
 6. Tool and model suggestions
 
-
 No AI system, provider, model, plugin, or tool may promote itself above this order.
 
 
 
 ## Main areas.
+
+[Audit](audit/README.md) · [Governance](governance/README.md) · [Compliance](compliance/README.md) · [Risk management](risk-management/README.md) · [Third-party licenses](legal/licenses/README.md) · [Images](assets/images/)
 
 
 | Path | Purpose |
@@ -111,10 +113,31 @@ All changes use a pull request. Security-, governance-, license-, or authorizati
 - Cloud Security Alliance: https://cloudsecurityalliance.org/
 - ISO/IEC JTC 1/SC 42: https://www.iso.org/committee/6794475.html
 
-
+<img width="auto" src="./assets/images/46DACB1A-303E-4C5A-83B4-D826994E34B7.PNG">
 
 ## © 2026 AegisAI Project · © 2026 SeaAI Project · LuCIA Trustworks, LLC
 
+## AI Security Architecture
+
+```mermaid
+flowchart TD
+    A["Multi-Provider Intelligence"] --> B["Provider Adapters"]
+    B --> C["AegisAI Kernel"]
+    C --> D["Policy Engine"]
+    C --> E["Authorization"]
+    C --> F["Identity"]
+    E --> G["Authorization Grant"]
+    G --> H["SeaAI Runtime"]
+    H --> I["Agent Execution"]
+    I --> J["Cryptographic Evidence"]
+    J --> K["Audit & Governance"]
+
+    style A fill:#101c38,color:#fff
+    style C fill:#005c85,color:#fff,stroke:#00e5ff
+    style G fill:#453488,color:#fff
+    style H fill:#00665d,color:#fff
+    style J fill:#18375a,color:#fff
+```
 
 - LuCIA Trustworks, LLC.logo  © 2026 by LuCIA Trustworks, LLC. is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International. To view a copy of this license, visit https://creativecommons.org/licenses/by-nc-sa/4.0/
 
@@ -135,7 +158,7 @@ All changes use a pull request. Security-, governance-, license-, or authorizati
 <div align="center">
 
 
-## Docker パートナー向け公式資料
+## Docker パートナー向け公式資料 <img width="160" src="./assets/images/docker-logo-blue.png">
 
 | 文書 | Docker公式PDF |
 | --- | --- |
@@ -176,17 +199,211 @@ Models, vendors, tools, and execution environments may propose actions—but non
 
 ```text
 AegisAI
+│
 ├── Kernel
-│   ├── Policy
+│   ├── Policy Engine
 │   ├── Authorization
+│   │   ├── Authorization Request
+│   │   ├── Authorization Decision
+│   │   ├── Authorization Grant
+│   │   └── Grant State Machine
 │   ├── Identity
-│   └── Audit
+│   ├── Trust Management
+│   ├── Cryptographic Evidence
+│   ├── Audit
+│   └── Human Approval
+│
+├── SeaAI
+│   ├── Orchestration
+│   ├── Agent Management
+│   │   ├── Soll
+│   │   ├── Astra
+│   │   ├── Luna
+│   │   └── External Agents
+│   ├── Task Distribution
+│   ├── Agent Communication
+│   ├── Session Management
+│   └── Human Interaction
+│
 ├── Runtime
-│   └── Soll
-├── Adapters
-├── MCP
+│   ├── Execution Engine
+│   ├── Runtime Execution Request
+│   ├── Sandbox
+│   ├── Resource Management
+│   ├── Isolation
+│   ├── Recovery
+│   └── Execution Lifecycle
+│
+├── Provider Adapters
+│   ├── OpenAI
+│   ├── Anthropic
+│   ├── Google
+│   ├── AWS
+│   ├── Microsoft
+│   ├── Apple
+│   ├── NVIDIA
+│   ├── AMD
+│   ├── Oracle
+│   ├── Cloudflare
+│   └── Ollama
+│
+├── Model Infrastructure
+│   ├── Cloud Inference
+│   ├── Local Inference
+│   ├── Distributed Inference
+│   ├── vLLM
+│   ├── MLX
+│   ├── Core ML
+│   ├── NVIDIA NIM
+│   ├── ONNX Runtime
+│   ├── GPU / NPU / CPU
+│   └── Model Registry
+│
+├── Knowledge Infrastructure
+│   ├── RAG
+│   ├── Vector Database
+│   ├── Embeddings
+│   ├── Reranking
+│   ├── Knowledge Graph
+│   ├── Document Intelligence
+│   ├── Agent Memory
+│   ├── Knowledge Validation
+│   └── Data Provenance
+│
+├── Protocols & Connectivity
+│   ├── MCP
+│   │   ├── Client
+│   │   ├── Server
+│   │   ├── Gateway
+│   │   └── Secure Tunnel
+│   ├── REST API
+│   ├── WebSocket
+│   ├── Webhook
+│   ├── A2A
+│   └── OpenAPI
+│
+├── Security
+│   ├── Zero Trust
+│   ├── Access Control
+│   ├── Secrets Management
+│   ├── Encryption
+│   ├── Data Loss Prevention
+│   ├── Prompt Injection Defense
+│   ├── Supply Chain Security
+│   ├── Vulnerability Management
+│   ├── Threat Detection
+│   └── Incident Response
+│
+├── Governance
+│   ├── Human Oversight
+│   ├── Accountability
+│   ├── AI Ethics
+│   ├── Model Governance
+│   ├── Data Governance
+│   └── Policy Management
+│
+├── Compliance
+│   ├── NIST
+│   │   ├── AI RMF
+│   │   ├── CSF 2.0
+│   │   ├── SP 800-207
+│   │   ├── SP 800-218A
+│   │   └── NICE
+│   ├── CSA
+│   │   ├── CCM
+│   │   ├── CAIQ
+│   │   ├── AICM
+│   │   ├── AI-CAIQ
+│   │   └── STAR for AI
+│   ├── ISO
+│   │   ├── ISO/IEC 42001
+│   │   └── ISO/IEC 27001
+│   ├── SOC 2
+│   ├── EU AI Act
+│   └── BSI AI C4
+│
+├── Risk Management
+│   ├── AI Risk
+│   ├── Operational Risk
+│   ├── Third-Party Risk
+│   ├── Privacy Risk
+│   └── Risk Assessment
+│
+├── Observability
+│   ├── Logging
+│   ├── Metrics
+│   ├── Distributed Tracing
+│   ├── Agent Monitoring
+│   ├── Token Usage
+│   ├── Latency
+│   ├── Cost Management
+│   └── Performance Evaluation
+│
+├── Infrastructure
+│   ├── Docker
+│   ├── Kubernetes
+│   ├── Cloudflare Workers
+│   ├── Edge Computing
+│   ├── Virtualization
+│   ├── Storage
+│   └── Network
+│
+├── Software Supply Chain
+│   ├── GitHub Actions
+│   ├── CI/CD
+│   ├── SBOM
+│   ├── Artifact Signing
+│   ├── Dependency Management
+│   └── Security Scanning
+│
+├── Administration
+│   ├── Management Console
+│   ├── Organization
+│   ├── Tenant Management
+│   ├── User Management
+│   ├── Role Management
+│   └── Billing
+│
+├── License
+│   ├── Vendor Agreements
+│   ├── Partner Agreements
+│   ├── Open Source Licenses
+│   └── Intellectual Property
+│
 └── Config
+    ├── AegisAI Canonical Configuration
+    ├── Provider Configuration
+    ├── Runtime Configuration
+    ├── Security Configuration
+    ├── Policy Configuration
+    └── Environment Configuration
 ```
+
+
+``` mermaid
+
+flowchart TD
+    A["Human Authority"] --> B["SeaAI Orchestration"]
+    B --> C["Multi-Agent Intelligence"]
+    C --> D["Provider Adapters"]
+    D --> E["AegisAI Kernel"]
+    E --> F["Policy & Identity"]
+    F --> G["Authorization Grant"]
+    G --> H["Secure Runtime"]
+    H --> I["Sandbox Execution"]
+    I --> J["Cryptographic Evidence"]
+    J --> K["Audit & Governance"]
+
+    style A fill:#172554,color:#fff
+    style B fill:#00665d,color:#fff
+    style C fill:#312e81,color:#fff
+    style E fill:#005c85,color:#fff,stroke:#00e5ff,stroke-width:3px
+    style G fill:#453488,color:#fff
+    style H fill:#00665d,color:#fff
+    style J fill:#18375a,color:#fff
+    style K fill:#172554,color:#fff
+```
+
 
 | Layer | Responsibility |
 | --- | --- |
@@ -378,15 +595,6 @@ LuCIA Trustworks, LLC. の企業統治、AIガバナンス、セキュリティ�
 | [ライセンス方針](legal/LICENSE-POLICY.md) | 自社成果物と第三者資料の利用条件 |
 | [Apple開発環境](technology/apple/APPLE-SWIFT-XCODE-BOUNDARY.md) | Swift・Xcodeの適用範囲 |
 | [Firebase採用基準](technology/firebase/FIREBASE-ADOPTION-GATE.md) | Firebaseを導入する場合の審査項目 |
-
-### Microsoft
-
-> [!WARNING]
-> **Microsoft Partner Listing**
->
-> As of fiscal year 2024, LuCIA Trustworks, LLC (“LTL”) has no record of being registered as a Microsoft business partner or of participating in any Microsoft startup support program or similar partnership.
->
-> Please verify the listing with the appropriate Microsoft department or representative and remove it immediately.
 
 
 ## Changes to policies are managed in a way that allows for the tracking of the reasons for the changes, their impact, and the records of their approval.
