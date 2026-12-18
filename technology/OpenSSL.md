@@ -101,18 +101,18 @@ GitHub pull requests. For more details, see [Contributing](#contributing).
 Build and Install
 =================
 
-After obtaining the Source, have a look at the [INSTALL](INSTALL.md) file for
+After obtaining the Source, have a look at the [INSTALL](https://github.com/openssl/openssl/blob/3288865622d88a81e97c387b3e2a8d9223969c37/INSTALL.md) file for
 detailed instructions about building and installing OpenSSL. For some
 platforms, the installation instructions are amended by a platform specific
 document.
 
- * [Notes for UNIX-like platforms](NOTES-UNIX.md)
- * [Notes for Android platforms](NOTES-ANDROID.md)
- * [Notes for Windows platforms](NOTES-WINDOWS.md)
- * [Notes for the DOS platform with DJGPP](NOTES-DJGPP.md)
- * [Notes for the OpenVMS platform](NOTES-VMS.md)
- * [Notes on Perl](NOTES-PERL.md)
- * [Notes on Valgrind](NOTES-VALGRIND.md)
+ * [Notes for UNIX-like platforms](https://github.com/openssl/openssl/blob/3288865622d88a81e97c387b3e2a8d9223969c37/NOTES-UNIX.md)
+ * [Notes for Android platforms](https://github.com/openssl/openssl/blob/3288865622d88a81e97c387b3e2a8d9223969c37/NOTES-ANDROID.md)
+ * [Notes for Windows platforms](https://github.com/openssl/openssl/blob/3288865622d88a81e97c387b3e2a8d9223969c37/NOTES-WINDOWS.md)
+ * [Notes for the DOS platform with DJGPP](https://github.com/openssl/openssl/blob/3288865622d88a81e97c387b3e2a8d9223969c37/NOTES-DJGPP.md)
+ * [Notes for the OpenVMS platform](https://github.com/openssl/openssl/blob/3288865622d88a81e97c387b3e2a8d9223969c37/NOTES-VMS.md)
+ * [Notes on Perl](https://github.com/openssl/openssl/blob/3288865622d88a81e97c387b3e2a8d9223969c37/NOTES-PERL.md)
+ * [Notes on Valgrind](https://github.com/openssl/openssl/blob/3288865622d88a81e97c387b3e2a8d9223969c37/NOTES-VALGRIND.md)
 
 Specific notes on upgrading to OpenSSL 3.x from previous versions can be found
 in the [ossl-guide-migration(7ossl)] manual page.
@@ -126,9 +126,9 @@ README Files
 There are some README.md files in the top level of the source distribution
 containing additional information on specific topics.
 
- * [Information about the OpenSSL QUIC protocol implementation](README-QUIC.md)
- * [Information about the OpenSSL Provider architecture](README-PROVIDERS.md)
- * [Information about using the OpenSSL FIPS validated module](README-FIPS.md)
+ * [Information about the OpenSSL QUIC protocol implementation](https://github.com/openssl/openssl/blob/3288865622d88a81e97c387b3e2a8d9223969c37/README-QUIC.md)
+ * [Information about the OpenSSL Provider architecture](https://github.com/openssl/openssl/blob/3288865622d88a81e97c387b3e2a8d9223969c37/README-PROVIDERS.md)
+ * [Information about using the OpenSSL FIPS validated module](https://github.com/openssl/openssl/blob/3288865622d88a81e97c387b3e2a8d9223969c37/README-FIPS.md)
 
 The OpenSSL Guide
 -----------------
@@ -151,7 +151,7 @@ Demos
 -----
 
 There are numerous source code demos for using various OpenSSL capabilities in the
-[demos subfolder](./demos).
+[demos subfolder](https://github.com/openssl/openssl/tree/3288865622d88a81e97c387b3e2a8d9223969c37/demos).
 
 Wiki
 ----
@@ -165,19 +165,19 @@ OpenSSL is licensed under the Apache License 2.0, which means that
 you are free to get and use it for commercial and non-commercial
 purposes as long as you fulfill its conditions.
 
-See the [LICENSE.txt](LICENSE.txt) file for more details.
+See the [LICENSE.txt](https://github.com/openssl/openssl/blob/3288865622d88a81e97c387b3e2a8d9223969c37/LICENSE.txt) file for more details.
 
 Support
 =======
 
 There are various ways to get in touch. The correct channel depends on
-your requirement. See the [SUPPORT](SUPPORT.md) file for more details.
+your requirement. See the [SUPPORT](https://github.com/openssl/openssl/blob/3288865622d88a81e97c387b3e2a8d9223969c37/SUPPORT.md) file for more details.
 
 Contributing
 ============
 
 If you are interested and willing to contribute to the OpenSSL project,
-please take a look at the [CONTRIBUTING](CONTRIBUTING.md) file.
+please take a look at the [CONTRIBUTING](https://github.com/openssl/openssl/blob/3288865622d88a81e97c387b3e2a8d9223969c37/CONTRIBUTING.md) file.
 
 Legalities
 ==========
