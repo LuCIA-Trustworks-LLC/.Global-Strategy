@@ -78,7 +78,7 @@ Use this key to opt in to the compliance behavior globally, as shown in the foll
 </dict>
 ```
 
-You can use the [`NSExceptionRequiresNIAPTLSPackageVersion`](/documentation/BundleResources/Information-Property-List/NSExceptionRequiresNIAPTLSPackageVersion) key within the [`NSExceptionDomains`](/documentation/BundleResources/Information-Property-List/NSAppTransportSecurity/NSExceptionDomains) dictionary to carve out behavior exceptions for specific domains.
+You can use the [`NSExceptionRequiresNIAPTLSPackageVersion`](https://developer.apple.com/documentation/BundleResources/Information-Property-List/NSExceptionRequiresNIAPTLSPackageVersion) key within the [`NSExceptionDomains`](https://developer.apple.com/documentation/BundleResources/Information-Property-List/NSAppTransportSecurity/NSExceptionDomains) dictionary to carve out behavior exceptions for specific domains.
 
 ---
 
