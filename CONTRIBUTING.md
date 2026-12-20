@@ -18,14 +18,13 @@
 
 AI agents cannot satisfy a human approval requirement.
 
-# 変更提案とレビュー
+# Change Proposals and Reviews
 
-1. 変更の目的、対象ファイル、影響範囲を記録します。
-2. 作業ブランチで編集し、`main` 宛てにPull Requestを作成します。
-3. PRには変更理由、確認した内容、残る課題を記載します。
-4. 方針、アクセス権、公開範囲に関わる変更は責任者の承認を記録します。
+1. Document the purpose of the change, the affected files, and the scope of impact.
+2. Perform edits on a working branch and create a pull request (PR) targeting the `main` branch.
+3. Include the rationale for the change, the verification steps taken, and any remaining open issues in the PR.
+4. For changes involving policies, access rights, or the scope of public availability, ensure that approval from the person in charge is documented.
 
-セキュリティやガバナンスの方針変更には、変更提案用Issueフォームを使えます。
-脆弱性や秘密情報を含む報告は [SECURITY.md](SECURITY.md) に従ってください。
+For changes to security or governance policies, you may use the issue form designated for change proposals.
 
 
