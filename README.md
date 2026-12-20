@@ -403,6 +403,39 @@ flowchart TD
 ```
 
 
+``` mermaid
+
+flowchart TD
+    U[社長・社員・認証済み利用者]
+    DNS[seaai.us DNS]
+    SSL[ZeroSSL / TLS]
+    GW[自社API Gateway]
+    K[AegisAI Kernel]
+    S[SeaAI Orchestration]
+
+    U --> DNS
+    U -->|HTTPS| SSL
+    SSL --> GW
+    GW --> K
+    K -->|Authorization Grant| S
+
+    S --> R[runtime.seaai.us]
+    S --> A[agents.seaai.us]
+    S --> C[code.seaai.us]
+    S --> L[lab.seaai.us]
+
+    R --> D[Docker]
+    D --> V[vLLM]
+    D --> E[Embedding]
+    D --> B[Vector Database]
+
+    K --> AU[audit.seaai.us]
+    S --> AU
+    R --> AU
+
+```
+
+
 | Layer | Responsibility |
 | --- | --- |
 | **Kernel** | The sole authority for policy, authorization, identity, and audit decisions |
