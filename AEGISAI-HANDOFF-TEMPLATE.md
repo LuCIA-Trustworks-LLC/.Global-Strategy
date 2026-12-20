@@ -1,94 +1,98 @@
 ```text
-AegisAI / SeaAI 共通作業引き継ぎテンプレート
+AegisAI / SeaAI Template for Handing Over Shared Tasks
 ```
 
 > [!NOTE]
-> 作業を引き継ぐときは、このテンプレートをコピーして使ってください。
+> When taking over a task, please copy and use this template.
+> 
 
 LuCIA Trustworks, LLC. · v0.1.0
 
-担当者・AI・作業環境が変わるときは、このテンプレートを案件ごとに複製し、最新版をチームで共有する。未確認の欄には「未確認」と記入する。機密資料や認証情報は記載せず、必要な証跡はアクセス制御された参照先で示す。
 
-1. 目的と権限
+Whenever there is a change in the assigned personnel, AI, or work environment, duplicate this template for the specific project and share the latest version with the team. For any sections that have not yet been verified, enter "Unverified." Do not include confidential documents or authentication credentials; instead, provide links to the necessary evidence via locations with appropriate access controls.
 
-項目	記入欄
-案件名・Issue / PR	［記入］
-更新日時・引き継ぎ元／引き継ぎ先	［日時・タイムゾーン／担当。未割当の場合はその旨］
-目的・完了条件	［何ができ、何で確認できれば完了か］
-承認者・承認の記録	［役割または氏名／参照先］
-実行を許可された範囲	［対象ファイル・環境・操作・共有先］
-別途承認が必要な操作	［公開、権限変更、本番操作など、案件に該当するもの］
 
-2. 正本と作業状態
+1. Purpose and Authorization
 
-項目	記入欄
-正本	［リポジトリURLまたは文書の参照先／基準ブランチ・コミットSHAまたは版］
-作業場所	［作業ブランチ／Codespaces、macOS、Windowsなど／対象パス］
-現在の状態	［設計中・実装中・検証中・レビュー待ち・ブロック中・完了］
-保存済みの変更	［ファイル、変更理由、最終コミットまたは文書版］
-未保存・未反映の変更	［差分の所在／未コミット・未プッシュ・未マージなど］
-守るべき設計・既存動作	［関連する設計書や作業指示、その版］
+Item	Entry Field
+Project Name / Issue / PR	[Enter here]
+Last Updated / Handover (From/To)	[Date & Time, Time Zone / Person in charge; specify if unassigned]
+Purpose & Completion Criteria	[What is the objective, and what criteria confirm its completion?]
+Approver & Approval Record	[Role or Name / Reference link]
+Authorized Scope of Execution	[Target files, environment, operations, and shared access]
+Operations Requiring Separate Approval	[e.g., public release, permission changes, production environment operations, etc.]
 
-3. 検証と証跡
+2. Source of Truth and Work Status
 
-確認した項目	実行方法・対象版	結果	証跡
-［記入］	［コマンドまたは手順／対象環境］	［合格・失敗・未実施］	［ログ、結果、レビューへの参照］
+Item	Entry Field
+Source of Truth	[Repository URL or document reference / Base branch, commit SHA, or version]
+Work Location	[Working branch / Environment (e.g., Codespaces, macOS, Windows) / Target path]
+Current Status	[In design, in implementation, under verification, awaiting review, blocked, or completed]
+Saved Changes	[Files, reason for changes, latest commit, or document version]
+Unsaved/Unapplied Changes	[Location of differences / Uncommitted, unpushed, unmerged, etc.]
+Design Constraints & Existing Behavior	[Relevant design specifications, work instructions, and their versions]
 
-•	未検証の範囲と既知の制約：［記入］
-•	関連するリスクID・統制・資料：［該当する場合に記入］
-•	取り下げ・復旧方法：［対象ブランチ、コミット、または戻す文書版］
+3. Verification and Audit Trail
 
-4. 再開する場所
+Item Verified	Method/Target Version	Result	Audit Trail
+[Enter details]	[Command or procedure / Target environment]	[Pass / Fail / Not performed]	[Reference to logs, results, or reviews]
 
-•	最初に行う作業：［対象・操作・期待結果を1件記入］
-•	残作業：［優先順／担当／完了条件］
-•	阻害要因と解除条件：［エラーや依存関係／誰が何を確認・承認すると再開できるか］
-•	次のレビュー：［確認してほしい差分・証跡／必要な承認］
+•	Unverified scope and known constraints: [Enter details]
+•	Related risk IDs, controls, and documentation: [Enter if applicable]
+•	Rollback/Recovery procedure: [Target branch, commit, or document version to revert to]
 
-引き継ぎ先は、正本と作業ブランチまたは文書版を照合し、許可された範囲で最初の作業を再開する。AegisAIの実行原則は Providers propose. The Kernel authorizes. The Runtime executes. 運用上の承認は、権限を持つ担当者の決裁記録で確認する。
+4. Resumption Point
 
-AegisAI / SeaAI 共通作業引き継ぎテンプレート
+•	Initial task: [Specify one task, the operation, and the expected result]
+•	Remaining tasks: [Priority / Assigned to / Completion criteria]
+•	Blockers and resolution criteria: [Errors or dependencies / Who must verify or approve what to allow resumption]
+•	Next review: [Changes/audit trail for review / Required approvals]
+
+The person taking over the task shall verify the working branch or document version against the master version and resume work from the initial task within the authorized scope. The operating principle of AegisAI is: "Providers propose. The Kernel authorizes. The Runtime executes." Operational approval must be verified via the decision record of an authorized individual.
+
+AegisAI / SeaAI Task Handover Template
 
 LuCIA Trustworks, LLC. · v0.1.0
 
-担当者・AI・作業環境が変わるときは、このテンプレートを案件ごとに複製し、最新版をチームで共有する。未確認の欄には「未確認」と記入する。機密資料や認証情報は記載せず、必要な証跡はアクセス制御された参照先で示す。
+Whenever there is a change in personnel, AI agent, or working environment, please duplicate this template for the specific project and share the latest version with the team. For any fields that have not yet been verified, enter "Not verified." Do not include confidential materials or authentication credentials; instead, point to the necessary audit trails via access-controlled references.
 
-1. 目的と権限
+1. Objective and Authorization
 
-項目	記入欄
-案件名・Issue / PR	［記入］
-更新日時・引き継ぎ元／引き継ぎ先	［日時・タイムゾーン／担当。未割当の場合はその旨］
-目的・完了条件	［何ができ、何で確認できれば完了か］
-承認者・承認の記録	［役割または氏名／参照先］
-実行を許可された範囲	［対象ファイル・環境・操作・共有先］
-別途承認が必要な操作	［公開、権限変更、本番操作など、案件に該当するもの］
+Item	Entry Field
+Project Name / Issue / PR	[Enter here]
+Date/Time of Update; Handover (From/To)	[Date/Time & Time Zone / Person in charge; specify if unassigned]
+Objective & Completion Criteria	[What is to be achieved, and what criteria confirm completion?]
+Approver & Approval Record	[Role or Name / Reference link]
+Authorized Scope of Execution	[Target files, environments, operations, and shared recipients]
+Operations Requiring Separate Approval	[Actions such as public release, permission changes, or production environment operations, as applicable]
 
-2. 正本と作業状態
+2. Source of Truth and Work Status
 
-項目	記入欄
-正本	［リポジトリURLまたは文書の参照先／基準ブランチ・コミットSHAまたは版］
-作業場所	［作業ブランチ／Codespaces、macOS、Windowsなど／対象パス］
-現在の状態	［設計中・実装中・検証中・レビュー待ち・ブロック中・完了］
-保存済みの変更	［ファイル、変更理由、最終コミットまたは文書版］
-未保存・未反映の変更	［差分の所在／未コミット・未プッシュ・未マージなど］
-守るべき設計・既存動作	［関連する設計書や作業指示、その版］
+Item	Entry Field
+Source of Truth	[Repository URL or document reference / Base branch, commit SHA, or version]
+Work Location	[Working branch / Environment (e.g., Codespaces, macOS, Windows) / Target path]
+Current Status	[In design, in implementation, under verification, awaiting review, blocked, or completed]
+Saved Changes	[Files, reason for changes, and latest commit or document version]
+Unsaved/Unapplied Changes	[Location of differences (e.g., uncommitted, unpushed, or unmerged changes)]
+Design Constraints & Existing Behavior	[Relevant design specifications, work instructions, and their versions]
 
-3. 検証と証跡
+3. Verification and Audit Trail
 
-確認した項目	実行方法・対象版	結果	証跡
-［記入］	［コマンドまたは手順／対象環境］	［合格・失敗・未実施］	［ログ、結果、レビューへの参照］
+Item Verified	Execution Method / Target Version	Result	Audit Trail
+[Enter here]	[Command or procedure / Target environment]	[Pass / Fail / Not performed]	[Logs, results, or references to reviews]
 
-•	未検証の範囲と既知の制約：［記入］
-•	関連するリスクID・統制・資料：［該当する場合に記入］
-•	取り下げ・復旧方法：［対象ブランチ、コミット、または戻す文書版］
+•	Unverified Scope and Known Constraints: [Enter here]
+•	Related Risk IDs, Controls, and Documentation: [Enter if applicable]
+•	Rollback/Recovery Procedure: [Target branch, commit, or document version to revert to]
 
-4. 再開する場所
+4. Resumption Point
 
-•	最初に行う作業：［対象・操作・期待結果を1件記入］
-•	残作業：［優先順／担当／完了条件］
-•	阻害要因と解除条件：［エラーや依存関係／誰が何を確認・承認すると再開できるか］
-•	次のレビュー：［確認してほしい差分・証跡／必要な承認］
+•	Initial task: [Specify one item: target, action, and expected outcome]
+•	Remaining tasks: [Priority / Assigned to / Completion criteria]
+•	Blockers and resolution conditions: [Errors or dependencies / Who must verify or approve what to allow resumption]
+•	Next review: [Changes or evidence requiring verification / Necessary approvals]
 
-引き継ぎ先は、正本と作業ブランチまたは文書版を照合し、許可された範囲で最初の作業を再開する。AegisAIの実行原則は Providers propose. The Kernel authorizes. The Runtime executes. 運用上の承認は、権限を持つ担当者の決裁記録で確認する。
+The person taking over the task shall compare the official version (master copy) against the working branch or document version, and resume the initial task within the authorized scope. The operating principle of AegisAI is: "Providers propose, the Kernel authorizes, and the Runtime executes." Operational approvals shall be verified via the decision records of the authorized personnel.
 
 
+2026: 12/20 GPT-6.3-Astra 
