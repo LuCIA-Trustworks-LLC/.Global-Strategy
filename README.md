@@ -50,7 +50,31 @@ This repository is the governance and operating baseline for LuCIA Trustworks, L
 ## Partner
 
 
-<a href="https://zerossl.com?fpr=takuya-22b6cc">
+<a href="https://zerossl.com?fpr=takuya-22b6cc"> [![Docker | LuCIA Trustworks, LLC](https://raw.githubusercontent.com/LuCIA-Trustworks-LLC/.Global-Strategy/refs/heads/main/assets/Business-images/Docker%20Partner%20logo.PNG)](https://www.docker.com)
+
+
+### Docker
+
+`Docker` provides a container-based platform for building, sharing, and running `applications` across diverse computing environments.
+
+#### Key Services and Features
+
+- **`Docker Desktop`** — Simplifies containerized `application` development and local testing.
+- **`Docker Hub`** — Provides access to container images and software distribution resources.
+- **`Docker Scout`** — Supports vulnerability management and software supply chain security.
+- **`Docker Hardened Images`** — Provides security-focused, minimal container images.
+- **`Docker MCP Toolkit`** — Enables the management and execution of `MCP servers` in isolated `container` environments.
+
+#### AI Infrastructure and Secure Development
+
+At `LuCIA Trustworks, LLC`, we explore Docker technologies to support reproducible `AI` environments, isolated agent execution, secure `software` supply chains, and vendor-neutral infrastructure for `AegisAI` and `SeaAI`.
+
+[Explore Docker →](https://www.docker.com)
+
+> Docker and the Docker logo are trademarks or registered trademarks of Docker, Inc. All rights reserved.
+
+--------------
+
   <img src="https://raw.githubusercontent.com/LuCIA-Trustworks-LLC/.Global-Strategy/main/assets/Business-images/ZeroSSL%20logo.PNG" alt="ZeroSSL" width="220">
 </a>
 
@@ -61,6 +85,7 @@ and subdomains. `Simplify` certificate management with
 automated issuance and renewal through `ACME`.
 
 
+--------------
 
 ## Repository purpose.
 
@@ -68,6 +93,7 @@ automated issuance and renewal through `ACME`.
 This repository defines how people, AI agents, software, evidence, and standards are governed. It does not contain production secrets, customer data, private keys, model weights, or large binary datasets.
 
 
+----------
 
 ## Authority order.
 
