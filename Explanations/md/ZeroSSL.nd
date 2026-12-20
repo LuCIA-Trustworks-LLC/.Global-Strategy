@@ -1,0 +1,27 @@
+## ZeroSSL
+
+[![ZeroSSL](zerossl-white.png)](https://zerossl.com?fpr=takuya-22b6cc)
+
+### Key Services and Features
+
+- **SSL/TLS Certificate Issuance**  
+  Supports free 90-day certificates, annual certificate plans,
+  and wildcard certificates.
+
+- **Browser-Based Issuance & Domain Validation**  
+  Supports email verification, DNS (CNAME) validation,
+  and HTTP file uploads.
+
+- **Automation & Developer Tools**  
+  Provides ACME client integration, a REST API,
+  SSL monitoring, and installation verification tools.
+
+### Resources
+
+- [Official Website](https://zerossl.com?fpr=takuya-22b6cc)
+- [Developer Documentation](https://zerossl.com/documentation/)
+- [Help Center](https://help.zerossl.com/)
+
+> [!TIP]
+> Excellent service. Highly recommended for securing subdomains
+> and automating SSL/TLS certificate management.
