@@ -47,6 +47,20 @@ This repository is the governance and operating baseline for LuCIA Trustworks, L
 > Providers propose. The Kernel authorizes. The Runtime executes.
 
 
+## Partner
+
+
+<a href="https://zerossl.com?fpr=takuya-22b6cc">
+  <img src="https://raw.githubusercontent.com/LuCIA-Trustworks-LLC/.Global-Strategy/main/assets/Business-images/ZeroSSL%20logo.PNG" alt="ZeroSSL" width="220">
+</a>
+
+> [!IMPORTANT]
+**Secure your domains with `ZeroSSL`.**
+> `Get free 90-day SSL/TLS` certificates for`your'`websites
+and subdomains. `Simplify` certificate management with
+automated issuance and renewal through `ACME`.
+
+
 
 ## Repository purpose.
 
@@ -598,8 +612,6 @@ This optimized representation of the model is included in your app bundle
 and is what’s used to make predictions while the app is running on a device. 
 
 
-
-
 ---
 
 <div align="center">
@@ -689,7 +701,7 @@ These additions allow developers to build seamless workflows ranging from contin
 - [Expand the capabilities of your Virtualization app](https://developer.apple.com/videos/play/wwdc2026/224)
 
 
-検索 - Apple Developer
+Search - Apple Developer
 
 
 
@@ -763,4 +775,5 @@ You can use the [`NSExceptionRequiresNIAPTLSPackageVersion`](/documentation/Bund
 ---
 
 Copyright &copy; 2026 Apple Inc. All rights reserved. | [Terms of Use](https://www.apple.com/legal/internet-services/terms/site.html) | [Privacy Policy](https://www.apple.com/privacy/privacy-policy)
+
 
