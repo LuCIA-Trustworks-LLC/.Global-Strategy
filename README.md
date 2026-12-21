@@ -50,7 +50,7 @@ This repository is the governance and operating baseline for LuCIA Trustworks, L
 ## Partner
 
 
-<a href="https://zerossl.com?fpr=takuya-22b6cc"> [![Docker | LuCIA Trustworks, LLC](https://raw.githubusercontent.com/LuCIA-Trustworks-LLC/.Global-Strategy/refs/heads/main/assets/Business-images/Docker%20Partner%20logo.PNG)](https://www.docker.com)
+[![Docker | LuCIA Trustworks, LLC](https://raw.githubusercontent.com/LuCIA-Trustworks-LLC/.Global-Strategy/refs/heads/main/assets/Business-images/Docker%20Partner%20logo.PNG)](https://www.docker.com)
 
 
 ### Docker
@@ -75,6 +75,7 @@ At `LuCIA Trustworks, LLC`, we explore Docker technologies to support reproducib
 
 --------------
 
+<a href="https://zerossl.com?fpr=takuya-22b6cc">
   <img src="https://raw.githubusercontent.com/LuCIA-Trustworks-LLC/.Global-Strategy/main/assets/Business-images/ZeroSSL%20logo.PNG" alt="ZeroSSL" width="220">
 </a>
 
