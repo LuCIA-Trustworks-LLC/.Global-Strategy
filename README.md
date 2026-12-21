@@ -75,9 +75,7 @@ At `LuCIA Trustworks, LLC`, we explore Docker technologies to support reproducib
 
 --------------
 
-<a href="https://zerossl.com?fpr=takuya-22b6cc">
-  <img src="https://raw.githubusercontent.com/LuCIA-Trustworks-LLC/.Global-Strategy/main/assets/Business-images/ZeroSSL%20logo.PNG" alt="ZeroSSL" width="220">
-</a>
+[![ZeroSSL](https://raw.githubusercontent.com/LuCIA-Trustworks-LLC/.Global-Strategy/refs/heads/main/assets/Business-images/ZeroSSL%20logo.PNG)](https://zerossl.com?fpr=takuya-22b6cc)
 
 > [!IMPORTANT]
 **Secure your domains with `ZeroSSL`.**
