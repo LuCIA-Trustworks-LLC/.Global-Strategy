@@ -552,6 +552,46 @@ AegisAI is being developed with reference to established security and governance
 
 These references inform the project; they do not imply certification, endorsement, or completed compliance.
 
+## AI Agent Development & Governance
+
+LuCIA Trustworks develops a vendor-neutral AI workforce architecture that separates agent identity, knowledge, skills, execution, and authority. Our design treats organizational knowledge and verified capabilities as durable company assets rather than properties of a particular model.
+
+| Development layer | Operating objective |
+| --- | --- |
+| Agent identity and profiles | Define individual roles, responsibilities, and delegated authority. |
+| Skills | Maintain versioned, testable task procedures and tool capabilities. |
+| Knowledge and RAG | Retrieve approved knowledge with provenance and access controls. |
+| Performance engineering | Measure TTFT, p95 latency, task success, and cost per completed task. |
+| Continuous evaluation | Validate instruction compliance, retrieval quality, security, and regression resistance. |
+| Distributed execution | Coordinate remote workers through a shared control plane and isolated runtimes. |
+
+```mermaid
+flowchart TD
+    H[Human executive authority] --> K[AegisAI Kernel]
+    K --> O[SeaAI orchestration]
+    O --> W[Web architecture and design]
+    O --> S[Web security and operations]
+    W --> E[Evaluation and evidence]
+    S --> E
+    E --> R[Reviewed skills and knowledge]
+    R --> O
+```
+
+### Operating principles
+
+- Centralize task coordination and audit while distributing authorized execution.
+- Separate reusable chat interfaces from agent identity and persistent session state.
+- Use authenticated gateways and tenant-scoped MCP access; keep internal endpoints and credentials outside public documentation.
+- Improve capabilities through reviewed skills, retrieval, evaluation, and controlled releases before considering model retraining.
+- Preserve human executive authority over corporate assets, domains, billing, and production releases.
+- Reference NIST, CSA CCM and AICM, OWASP ASVS, and relevant ISO/IEC standards in control mapping and evidence development. Restricted source materials remain subject to their applicable access and licensing terms.
+
+### Initial operational use case
+
+Our initial Web operations design assigns distinct architecture/design and security/operations responsibilities to two AI agents supporting [LuCIA Trustworks](https://lucia-trustworks.llc). The objective is continuous, accountable work within approved scope, with task persistence, reviewable changes, and measurable outcomes.
+
+**Status:** Research and development. This section describes the operating design and commitments, not a claim that all agents, remote execution services, or controls are deployed or certified.
+
 ## Project status.
 
 > [!IMPORTANT]
