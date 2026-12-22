@@ -1,6 +1,6 @@
-<img width="auto" src="https://raw.githubusercontent.com/LuCIA-Trustworks-LLC/.Global-Strategy/refs/heads/main/assets/Business-images/87DC2C37-8DF4-4690-8676-6EEBD9594F14.JPG">
+<img width="auto" src="./assets/images/87DC2C37-8DF4-4690-8676-6EEBD9594F14.JPG">
 <p align="center">
-  <img src="./assets/LuCIA%20Trustworks%20%E3%83%95%E3%82%9A%E3%83%A9%E3%82%A4%E3%83%8F%E3%82%99%E3%82%B7%E3%83%BC%E3%81%A8%E3%83%86%E3%82%99%E3%83%BC%E3%82%BF%E3%82%AB%E3%82%99%E3%83%8F%E3%82%99%E3%83%8A%E3%83%B3%E3%82%B9%28%E3%83%95%E3%82%9A%E3%83%AD%E3%83%B3%E3%83%95%E3%82%9A%E3%83%88%E3%81%AA%E3%81%97%29.png"
+  <img src="./assets/images/LuCIA%20Trustworks%20%E3%83%95%E3%82%9A%E3%83%A9%E3%82%A4%E3%83%8F%E3%82%99%E3%82%B7%E3%83%BC%E3%81%A8%E3%83%86%E3%82%99%E3%83%BC%E3%82%BF%E3%82%AB%E3%82%99%E3%83%8F%E3%82%99%E3%83%8A%E3%83%B3%E3%82%B9%28%E3%83%95%E3%82%9A%E3%83%AD%E3%83%B3%E3%83%95%E3%82%9A%E3%83%88%E3%81%AA%E3%81%97%29.png"
        alt="LuCIA Trustworks, LLC. — Privacy & Data Governance"
        width="auto">
 </p>
@@ -13,12 +13,12 @@
 </p>
 
 <p align="center">
-  <img src="./legal/IMG_8281.PNG"
+  <img src="./assets/images/IMG_8281.PNG"
        alt="ISO/IEC 42001:2023 認証マーク"
        width="180">
 </p>
 
-<img width="60" src="https://raw.githubusercontent.com/LuCIA-Trustworks-LLC/.Global-Strategy/refs/heads/main/NIST-CSF_gov.%E8%AA%8D%E8%A8%BC.WEBP"><img width="60" src="https://raw.githubusercontent.com/LuCIA-Trustworks-LLC/.Global-Strategy/refs/heads/main/CSF_%E8%AA%8D%E8%A8%BC.WEBP"><img width="60" src="https://raw.githubusercontent.com/LuCIA-Trustworks-LLC/.Global-Strategy/refs/heads/main/ISO%3A27701%3A2019.PNG.AVIF">
+<img width="60" src="./assets/images/NIST-CSF_gov.%E8%AA%8D%E8%A8%BC.WEBP"><img width="60" src="./assets/images/CSF_%E8%AA%8D%E8%A8%BC.WEBP"><img width="60" src="./assets/images/ISO%3A27701%3A2019.PNG.AVIF">
 
 [![PkgGoDev](https://img.shields.io/badge/go.dev-docs-007d9c?style=flat-square&logo=go&logoColor=white)](https://pkg.go.dev/github.com/docker/compose/v5)
 [![PyPI - Python Version](https://img.shields.io/pypi/pyversions/aws-sam-translator?label=Python)](https://pypi.org/project/aws-sam-translator/)
@@ -34,7 +34,7 @@
 
 <p align="center">
 
-<img width="auto" src="https://raw.githubusercontent.com/LuCIA-Trustworks-LLC/.Global-Strategy/refs/heads/main/assets/LuCIA%20Trustworks%20AI%20LOGOPNG.PNG">
+<img width="auto" src="./assets/images/LuCIA%20Trustworks%20AI%20LOGOPNG.PNG">
 
 </p>
 
@@ -140,6 +140,10 @@ No AI system, provider, model, plugin, or tool may promote itself above this ord
 
 ## Main areas.
 
+[Audit](audit/README.md) · [Governance](governance/README.md) · [Compliance](compliance/README.md) · [Risk management](risk-management/README.md) · [Third-party licenses](legal/licenses/README.md) · [Images](assets/images/)
+
+[CSA](compliance/csa/) · [NIST](compliance/nist/) · [Repository governance](governance/repositories/) · [Technology](technology/) · [Security](security/) · [iOS](library/IOS/) · [Business](library/Business/) · [Images](assets/images/)
+
 
 | Path | Purpose |
 | --- | --- |
@@ -180,7 +184,7 @@ All changes use a pull request. Security-, governance-, license-, or authorizati
 - Cloud Security Alliance: https://cloudsecurityalliance.org/
 - ISO/IEC JTC 1/SC 42: https://www.iso.org/committee/6794475.html
 
-<img width="auto" src="https://raw.githubusercontent.com/LuCIA-Trustworks-LLC/.Global-Strategy/refs/heads/main/assets/Business-images/46DACB1A-303E-4C5A-83B4-D826994E34B7.PNG">
+<img width="auto" src="./assets/images/46DACB1A-303E-4C5A-83B4-D826994E34B7.PNG">
 
 ## © 2026 AegisAI Project · © 2026 SeaAI Project · LuCIA Trustworks, LLC
 
@@ -225,7 +229,7 @@ flowchart TD
 <div align="center">
 
 
-## Docker パートナー向け公式資料 <img width="160" src="https://raw.githubusercontent.com/LuCIA-Trustworks-LLC/.Global-Strategy/refs/heads/main/assets/Business-images/docker-logo-blue.png">
+## Docker パートナー向け公式資料 <img width="160" src="./assets/images/docker-logo-blue.png">
 
 | 文書 | Docker公式PDF |
 | --- | --- |
@@ -237,10 +241,10 @@ flowchart TD
 
 
 
-![LuCIA Trustworks, LLC. — Privacy & Data Governance](./A26F74D0-D7AD-41CB-94A0-0D01EAEC732B.PNG)
+![LuCIA Trustworks, LLC. — Privacy & Data Governance](./assets/images/A26F74D0-D7AD-41CB-94A0-0D01EAEC732B.PNG)
 
 
-# <h1 align="center">AegisAI&nbsp; <img src="./AegisAl-origin.PNG" alt="" width="56" align="middle"></h1>
+# <h1 align="center">AegisAI&nbsp; <img src="./assets/images/AegisAl-origin.PNG" alt="" width="56" align="middle"></h1>
 
 ### Built for the space between trust and autonomy.
 
@@ -825,7 +829,7 @@ Use this key to opt in to the compliance behavior globally, as shown in the foll
 </dict>
 ```
 
-You can use the [`NSExceptionRequiresNIAPTLSPackageVersion`](/documentation/BundleResources/Information-Property-List/NSExceptionRequiresNIAPTLSPackageVersion) key within the [`NSExceptionDomains`](/documentation/BundleResources/Information-Property-List/NSAppTransportSecurity/NSExceptionDomains) dictionary to carve out behavior exceptions for specific domains.
+You can use the [`NSExceptionRequiresNIAPTLSPackageVersion`](https://developer.apple.com/documentation/BundleResources/Information-Property-List/NSExceptionRequiresNIAPTLSPackageVersion) key within the [`NSExceptionDomains`](https://developer.apple.com/documentation/BundleResources/Information-Property-List/NSAppTransportSecurity/NSExceptionDomains) dictionary to carve out behavior exceptions for specific domains.
 
 ---
 
