@@ -174,7 +174,6 @@ Baseline v0.1 is a governance design, not a certification or legal opinion. A re
 
 ## Contribution gate.
 
-
 All changes use a pull request. Security-, governance-, license-, or authorization-sensitive changes require human approval from the designated owner. AI agents may draft and test; they may not self-approve, merge, publish, rotate credentials, or change their own authority.
 
 ---------------
@@ -189,11 +188,16 @@ All changes use a pull request. Security-, governance-, license-, or authorizati
 - Cloud Security Alliance: https://cloudsecurityalliance.org/
 - ISO/IEC JTC 1/SC 42: https://www.iso.org/committee/6794475.html
 
+------------
+
 <img width="auto" src="https://raw.githubusercontent.com/LuCIA-Trustworks-LLC/.Global-Strategy/refs/heads/main/assets/Business-images/46DACB1A-303E-4C5A-83B4-D826994E34B7.PNG">
 
 ---------------
 
-## © 2026 AegisAI Project · © 2026 SeaAI Project · LuCIA Trustworks, LLC
+<img width="auto" src="https://raw.githubusercontent.com/LuCIA-Trustworks-LLC/.Global-Strategy/refs/heads/main/assets/Business-images/LuCIA%20Trustworks%20%E3%83%AD%E3%82%B3%E3%82%99.PNG">
+
+##  © 2026 AegisAI Project · © 2026 SeaAI Project · LuCIA Trustworks, LLC
+
 
 ---------------
 
