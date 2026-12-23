@@ -26,6 +26,7 @@
 [![](https://img.shields.io/endpoint?url=https%3A%2F%2Fswiftpackageindex.com%2Fapi%2Fpackages%2Fswift-server%2Fswift-openapi-async-http-client%2Fbadge%3Ftype%3Dswift-versions)](https://swiftpackageindex.com/swift-server/swift-openapi-async-http-client)[![homebrew](https://img.shields.io/homebrew/v/pandoc.svg)](https://formulae.brew.sh/formula/pandoc)
 [![](https://img.shields.io/endpoint?url=https%3A%2F%2Fswiftpackageindex.com%2Fapi%2Fpackages%2Fswift-server%2Fswift-openapi-async-http-client%2Fbadge%3Ftype%3Dplatforms)](https://swiftpackageindex.com/swift-server/swift-openapi-async-http-client)
 
+-------------
 
 > [!WARNING]
 > **Caveat**
@@ -88,7 +89,6 @@ At `LuCIA Trustworks, LLC`, we explore Docker technologies to support reproducib
 and subdomains. `Simplify` certificate management with
 automated issuance and renewal through `ACME`.
 
-
 --------------
 
 [![CSA](https://raw.githubusercontent.com/LuCIA-Trustworks-LLC/.Global-Strategy/refs/heads/main/assets/Business-images/CSA%20ZerTrust%20STAR認証.PNG)](https://cloudsecurityalliance.org/education/cczt)
@@ -120,7 +120,6 @@ automated issuance and renewal through `ACME`.
 - [Turkish/Türkçe](https://github.com/cncf/foundation/blob/main/code-of-conduct-languages/tr.md)
 - [Ukrainian/Українська](https://github.com/cncf/foundation/blob/main/code-of-conduct-languages/uk.md)
 - [Vietnamese/Tiếng Việt](https://github.com/cncf/foundation/blob/main/code-of-conduct-languages/vi.md)
-
 
 
 -------------------------
@@ -247,10 +246,7 @@ flowchart TD
 | 認定再販契約書 | [Docker Reseller Agreement - Authorized Partner](https://www.docker.com/app/uploads/2023/07/Docker_Authorized_Reseller_Agreement.pdf) |
 | パートナー行動規範 | [Docker Mariner Channel Partner Program Code of Conduct](https://www.docker.com/app/uploads/2023/07/Partner_Code_of_Conduct.pdf) |
 
-
 --------------
-
-
 
 ![LuCIA Trustworks, LLC. — Privacy & Data Governance](./A26F74D0-D7AD-41CB-94A0-0D01EAEC732B.PNG)
 
@@ -594,10 +590,13 @@ Current work focuses on the authorization contract, grant lifecycle, policy bind
 AegisAI is a project of **LuCIA Trustworks, LLC.**  
 Related research and creative direction: **SeaAI Project.**
 
+---------------
+
 ## License.
 
 Documentation and project materials are licensed under the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-nc-sa/4.0/), unless a file states otherwise.
 
+-----------------
 
 ## About the CSF 2.0 Community Profile Template.
 
@@ -612,7 +611,10 @@ Please send questions or feedback regarding this template to framework-profiles@
 
 ---------------
 
-# Integrating a Core ML Model into Your App.
+[Core ML Tools](https://apple.github.io/coremltools/docs-guides/source/overview-coremltools.html)
+<img width="70" src="https://raw.githubusercontent.com/apple/coremltools/refs/heads/main/docs/logo.png">
+
+## Integrating a Core ML Model into Your App.
 
 Add a simple model to an app, 
 pass input data to the model, and process the model's predictions. 
