@@ -86,6 +86,10 @@ automated issuance and renewal through `ACME`.
 
 --------------
 
+[![CSA](https://raw.githubusercontent.com/LuCIA-Trustworks-LLC/.Global-Strategy/refs/heads/main/assets/Business-images/CSA%20ZerTrust%20STAR認証.PNG)](https://cloudsecurityalliance.org/education/cczt)
+
+
+--------------
 # Other languages available
 - [Arabic/العربية](https://github.com/cncf/foundation/blob/main/code-of-conduct-languages/ar.md)
 - [Bengali/বাংলা](https://github.com/cncf/foundation/blob/main/code-of-conduct-languages/bn.md)
