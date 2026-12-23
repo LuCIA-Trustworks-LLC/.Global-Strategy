@@ -18,7 +18,11 @@
        width="180">
 </p>
 
+-------------
+
 <img width="60" src="https://raw.githubusercontent.com/LuCIA-Trustworks-LLC/.Global-Strategy/refs/heads/main/NIST-CSF_gov.%E8%AA%8D%E8%A8%BC.WEBP"><img width="60" src="https://raw.githubusercontent.com/LuCIA-Trustworks-LLC/.Global-Strategy/refs/heads/main/CSF_%E8%AA%8D%E8%A8%BC.WEBP"><img width="60" src="https://raw.githubusercontent.com/LuCIA-Trustworks-LLC/.Global-Strategy/refs/heads/main/ISO%3A27701%3A2019.PNG.AVIF"><img width="60" src="https://raw.githubusercontent.com/LuCIA-Trustworks-LLC/.Global-Strategy/refs/heads/main/assets/Business-images/CSA%20Japan.PNG"><img width="60" src="https://raw.githubusercontent.com/LuCIA-Trustworks-LLC/.Global-Strategy/refs/heads/main/assets/Business-images/CSA%20San%20Francisco.PNG">
+
+------------
 
 [![PkgGoDev](https://img.shields.io/badge/go.dev-docs-007d9c?style=flat-square&logo=go&logoColor=white)](https://pkg.go.dev/github.com/docker/compose/v5)
 [![PyPI - Python Version](https://img.shields.io/pypi/pyversions/aws-sam-translator?label=Python)](https://pypi.org/project/aws-sam-translator/)
@@ -33,18 +37,25 @@
 >
 > Please pay attention to the [NIST Copyright and Disclaimer](https://www.nist.gov/copyrights-disclaimers).
 
+------------
+
 <p align="center">
 
 <img width="auto" src="https://raw.githubusercontent.com/LuCIA-Trustworks-LLC/.Global-Strategy/refs/heads/main/assets/LuCIA%20Trustworks%20AI%20LOGOPNG.PNG">
 
 </p>
 
+------------
 
 ## LuCIA Trustworks — Global Strategy " Supported by Omdia. "
 
 [![Omdia](https://raw.githubusercontent.com/LuCIA-Trustworks-LLC/.Global-Strategy/refs/heads/main/assets/Business-images/Omdia%20LOGO.PNG)](https://omdia.tech.informa.com/about-us)
 
 -----------
+
+[![informa](https://www.techtarget.com/static/img/ITechTarget-Logo.png?282716181226)](https://www.informa.com/)
+
+------------
 
 This repository is the governance and operating baseline for LuCIA Trustworks, LLC., AegisAI Project, and SeaAI Project.
 
@@ -53,7 +64,6 @@ This repository is the governance and operating baseline for LuCIA Trustworks, L
 ---------------
 
 ## Partner
-
 
 [![Docker | LuCIA Trustworks, LLC](https://raw.githubusercontent.com/LuCIA-Trustworks-LLC/.Global-Strategy/refs/heads/main/assets/Business-images/Docker%20Partner%20logo.PNG)](https://www.docker.com)
 
@@ -93,8 +103,8 @@ automated issuance and renewal through `ACME`.
 
 [![CSA](https://raw.githubusercontent.com/LuCIA-Trustworks-LLC/.Global-Strategy/refs/heads/main/assets/Business-images/CSA%20ZerTrust%20STAR認証.PNG)](https://cloudsecurityalliance.org/education/cczt)
 
-
 --------------
+
 # Other languages available
 - [Arabic/العربية](https://github.com/cncf/foundation/blob/main/code-of-conduct-languages/ar.md)
 - [Bengali/বাংলা](https://github.com/cncf/foundation/blob/main/code-of-conduct-languages/bn.md)
@@ -121,19 +131,15 @@ automated issuance and renewal through `ACME`.
 - [Ukrainian/Українська](https://github.com/cncf/foundation/blob/main/code-of-conduct-languages/uk.md)
 - [Vietnamese/Tiếng Việt](https://github.com/cncf/foundation/blob/main/code-of-conduct-languages/vi.md)
 
-
 -------------------------
 
 ## Repository purpose.
 
-
 This repository defines how people, AI agents, software, evidence, and standards are governed. It does not contain production secrets, customer data, private keys, model weights, or large binary datasets.
-
 
 ----------
 
 ## Authority order.
-
 
 1. Applicable law and signed company obligations
 2. Human executive authority of LuCIA Trustworks, LLC.
@@ -147,7 +153,6 @@ No AI system, provider, model, plugin, or tool may promote itself above this ord
 --------------
 
 ## Main areas.
-
 
 | Path | Purpose |
 | --- | --- |
@@ -175,7 +180,6 @@ All changes use a pull request. Security-, governance-, license-, or authorizati
 ---------------
 
 ## Public references.
-
 
 - Apple PKI: https://www.apple.com/certificateauthority/
 - Xcode: https://developer.apple.com/xcode/
@@ -251,7 +255,7 @@ flowchart TD
 ![LuCIA Trustworks, LLC. — Privacy & Data Governance](./A26F74D0-D7AD-41CB-94A0-0D01EAEC732B.PNG)
 
 
-# <h1 align="center">AegisAI&nbsp; <img src="./AegisAl-origin.PNG" alt="" width="56" align="middle"></h1>
+## <h1 align="center">AegisAI&nbsp; <img src="./AegisAl-origin.PNG" alt="" width="56" align="middle"></h1>
 
 ### Built for the space between trust and autonomy.
 
@@ -263,7 +267,7 @@ flowchart TD
 
 </div>
 
----------
+------------
 
 ## The principle.
 
