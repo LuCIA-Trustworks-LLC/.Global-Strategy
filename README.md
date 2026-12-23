@@ -41,17 +41,22 @@
 
 ## LuCIA Trustworks — Global Strategy " Supported by Omdia. "
 
+[![Omdia](https://raw.githubusercontent.com/LuCIA-Trustworks-LLC/.Global-Strategy/refs/heads/main/assets/Business-images/Omdia%20LOGO.PNG)](https://omdia.tech.informa.com/about-us)
+
+-----------
 
 This repository is the governance and operating baseline for LuCIA Trustworks, LLC., AegisAI Project, and SeaAI Project.
 
 > Providers propose. The Kernel authorizes. The Runtime executes.
 
+---------------
 
 ## Partner
 
 
 [![Docker | LuCIA Trustworks, LLC](https://raw.githubusercontent.com/LuCIA-Trustworks-LLC/.Global-Strategy/refs/heads/main/assets/Business-images/Docker%20Partner%20logo.PNG)](https://www.docker.com)
 
+--------------
 
 ### Docker
 
@@ -140,7 +145,7 @@ This repository defines how people, AI agents, software, evidence, and standards
 
 No AI system, provider, model, plugin, or tool may promote itself above this order.
 
-
+--------------
 
 ## Main areas.
 
@@ -155,23 +160,20 @@ No AI system, provider, model, plugin, or tool may promote itself above this ord
 | `technology/firebase/` | Firebase candidacy, data and authorization boundaries |
 | `.github/` | Ownership, PR controls, templates, safe automation |
 
-
+-------------------
 
 ## Status.
 
-
-
 Baseline v0.1 is a governance design, not a certification or legal opinion. A referenced standard informs controls only when a mapping and evidence record exist. No file may claim NIST, CSA, ISO, Apple, or other certification without independent evidence and approval.
 
-
-
+----------------
 
 ## Contribution gate.
 
 
 All changes use a pull request. Security-, governance-, license-, or authorization-sensitive changes require human approval from the designated owner. AI agents may draft and test; they may not self-approve, merge, publish, rotate credentials, or change their own authority.
 
-
+---------------
 
 ## Public references.
 
@@ -186,7 +188,11 @@ All changes use a pull request. Security-, governance-, license-, or authorizati
 
 <img width="auto" src="https://raw.githubusercontent.com/LuCIA-Trustworks-LLC/.Global-Strategy/refs/heads/main/assets/Business-images/46DACB1A-303E-4C5A-83B4-D826994E34B7.PNG">
 
+---------------
+
 ## © 2026 AegisAI Project · © 2026 SeaAI Project · LuCIA Trustworks, LLC
+
+---------------
 
 ## AI Security Architecture
 
@@ -210,11 +216,14 @@ flowchart TD
     style J fill:#18375a,color:#fff
 ```
 
+-----------------
+
 - LuCIA Trustworks, LLC.logo  © 2026 by LuCIA Trustworks, LLC. is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International. To view a copy of this license, visit https://creativecommons.org/licenses/by-nc-sa/4.0/
 
 
 -  © 2026 AegisAI Project.  © 2026 by LuCIA Trustworks, LLC. is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International. To view a copy of this license, visit https://creativecommons.org/licenses/by-nc-sa/4.0/
 
+---------------
 
 # I will decline contact from those who cannot provide an answer regarding.
 
@@ -228,6 +237,8 @@ flowchart TD
 
 <div align="center">
 
+
+------------
 
 ## Docker パートナー向け公式資料 <img width="160" src="https://raw.githubusercontent.com/LuCIA-Trustworks-LLC/.Global-Strategy/refs/heads/main/assets/Business-images/docker-logo-blue.png">
 
@@ -256,7 +267,7 @@ flowchart TD
 
 </div>
 
----
+---------
 
 ## The principle.
 
@@ -265,6 +276,8 @@ flowchart TD
 AegisAI separates intelligence from authority.
 
 Models, vendors, tools, and execution environments may propose actions—but none of them become the final authority. Every consequential action must pass through explicit policy, authorization, identity, and audit controls before execution.
+
+-------------
 
 ## Architecture
 
@@ -450,6 +463,7 @@ AegisAI
     └── Environment Configuration
 ```
 
+------------
 
 ``` mermaid
 
@@ -475,6 +489,7 @@ flowchart TD
     style K fill:#172554,color:#fff
 ```
 
+-----------
 
 ``` mermaid
 
@@ -508,6 +523,7 @@ flowchart TD
 
 ```
 
+---------------
 
 | Layer | Responsibility |
 | --- | --- |
@@ -516,6 +532,8 @@ flowchart TD
 | **Adapters** | Connect providers and platforms without transferring authority to them |
 | **MCP** | Provides a controlled interoperability boundary |
 | **Config** | Holds canonical, reviewable system configuration |
+
+-------------
 
 ## Authorization model.
 
@@ -536,6 +554,8 @@ ISSUED ──▶ CLAIMED ──▶ CONSUMED
 
 Requests, grants, policies, provenance, and evidence are cryptographically bindable so that an approved action cannot be silently replaced at execution time.
 
+-----------------
+
 ## Design commitments.
 
 - **Vendor neutrality** — no model, cloud, protocol, or platform becomes Kernel authority.
@@ -544,6 +564,8 @@ Requests, grants, policies, provenance, and evidence are cryptographically binda
 - **Fail-closed behavior** — missing, invalid, expired, replayed, or revoked authority stops execution.
 - **Evidence by design** — authorization and execution produce traceable audit records.
 - **Human accountability** — autonomy does not remove responsibility.
+
+-------------
 
 ## Governance direction.
 
@@ -556,12 +578,16 @@ AegisAI is being developed with reference to established security and governance
 
 These references inform the project; they do not imply certification, endorsement, or completed compliance.
 
+------------
+
 ## Project status.
 
 > [!IMPORTANT]
 > AegisAI is under active research and development. It is not currently represented as a production-ready security product.
 
 Current work focuses on the authorization contract, grant lifecycle, policy binding, provenance, evidence, replay resistance, and auditable runtime execution.
+
+-------------
 
 ## Organization.
 
@@ -584,7 +610,7 @@ This template contains the following worksheets:
 
 Please send questions or feedback regarding this template to framework-profiles@nist.gov.
 
-
+---------------
 
 # Integrating a Core ML Model into Your App.
 
