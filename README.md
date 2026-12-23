@@ -663,7 +663,7 @@ priceLabel.text = priceFormatter.string(for: price)
 
 - Note: The generated `prediction(solarPanels:greenhouses:size:)` method can throw an error. The most common type of error you’ll encounter when working with Core ML occurs when the details of the input data don't match the details the model is expecting—for example, an image in the wrong format. 
 
-## Build and Run a Core ML App.
+### Build and Run a Core ML App.             <img width="55" src="https://raw.githubusercontent.com/apple/coremltools/refs/heads/main/docs/logo.png">
 
 Xcode compiles the Core ML model 
 into a resource that’s been optimized to run on a device. 
