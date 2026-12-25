@@ -105,6 +105,10 @@ automated issuance and renewal through `ACME`.
 
 --------------
 
+[![CSA](https://raw.githubusercontent.com/LuCIA-Trustworks-LLC/.Global-Strategy/refs/heads/main/assets/Business-images/CSA%20%20CSS%20%20STAR%20%20認証%20.PNG)](https://cloudsecurityalliance.org/education/cczt)
+
+--------------
+
 # Other languages available
 - [Arabic/العربية](https://github.com/cncf/foundation/blob/main/code-of-conduct-languages/ar.md)
 - [Bengali/বাংলা](https://github.com/cncf/foundation/blob/main/code-of-conduct-languages/bn.md)
@@ -198,10 +202,10 @@ All changes use a pull request. Security-, governance-, license-, or authorizati
 
 ##  © 2026 AegisAI Project · © 2026 SeaAI Project · LuCIA Trustworks, LLC
 
-
 ---------------
 
-## AI Security Architecture
+## AI Security Architecture.
+
 
 ```mermaid
 flowchart TD
@@ -283,7 +287,7 @@ Models, vendors, tools, and execution environments may propose actions—but non
 
 -------------
 
-## Architecture
+## Architecture.
 
 ```text
 AegisAI
