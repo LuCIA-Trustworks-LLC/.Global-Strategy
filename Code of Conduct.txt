@@ -1,0 +1,180 @@
+## Code of Conduct
+
+- Effective Date: November 14, 2017
+
+> LuCIA Trustworks,LLC （The © 2026 AegisAI or © 2026 SeaAI Project was launched in Japan in 2026."AegisAI Accelerate the Defender Graph"
+(hereinafter referred to as AADG).
+
+
+## Introduction.
+
+- The purpose of LuCIA Trustworks, LLC is to support the collaborative development, availability, and adoption of open-source software, hardware, networks, and other technologies, as well as open protocols and standards (collectively and individually referred to as "Open Technologies").
+
+- The organization hosts various projects dedicated to the development of Open Technologies and other technical assets, materials, and processes (each such undertaking is referred to as a "Project," which may itself encompass any number of sub-projects).
+
+- We execute projects that bring visibility to robust, responsible security for AI, while also focusing on the research and development of fully automated agents to help protect enterprises.
+
+- Our employees are actively engaged in community building, providing support, and participating in developer-focused events. 
+
+- This includes our flagship initiative, "AegisAI Accelerate the Defender Graph" (hereinafter referred to as AADG)—a project launched in Japan in 2026—through which our team collaborates with developers from other organizations, regardless of their specific fields or domains.
+
+- A Code of Conduct (the "Code") is useful for defining acceptable behavior and promoting high standards of professional practice. It provides a benchmark for self-assessment and serves as a means to enhance an organization's identity.
+
+- The outputs from NIST projects and research are organized into distinct series; our team finds the insights gained from these materials both valuable and enjoyable to explore. 
+
+- (Each of these is referred to as a "series.") References to a "project" within this policy encompass the series associated with that project.
+
+
+## Statement of Intent.
+
+- AegisAI (© 2026) and the SeaAI Project (© 2026) are committed to maintaining a positive and professional work environment. 
+
+- This commitment entails fostering a workplace where participants at all levels conduct themselves in accordance with the rules set forth in the following code. 
+
+- The fundamental principle underlying this code is that we all share a collective responsibility for our work environment.
+
+
+## Code.
+
+- Treat one another with respect, professionalism, and fairness, while remaining mindful of the diverse backgrounds and unique strengths each person brings—especially in high-pressure or urgent situations.
+
+- Never engage in harassment or bullying—whether verbal, physical, or sexual—toward anyone.
+
+- Do not discriminate against others based on their personal characteristics or affiliations.
+Communicate constructively, and refrain from any behavior or language that is insulting or offensive.
+
+- Seek, accept, and provide objective criticism of work, and appropriately acknowledge the contributions of others.
+
+- Be honest about your own qualifications, as well as any situations that could potentially lead to a conflict of interest.
+
+- Please respect the privacy of others and the confidentiality of the data you access.
+
+- When it comes to cultural differences, exercise caution and restraint in your own actions, while remaining generous in your interpretation of the actions of others—though not to the extent of tolerating behavior or approaches that are disrespectful, unprofessional, unfair, or unwelcome.
+
+- Promote the principles of this code; if you are in a leadership position, please take action to steer discussions back to a more civil tone whenever inappropriate behavior is observed.
+
+- Ensure that you are posting in the appropriate channels and avoid off-topic discussions. Please keep this in mind when updating tasks or replying to emails that may be sent to a large number of recipients.
+
+
+### Stepping Down Thoughtfully: 
+Participants may join or leave projects at any time, and this applies to our projects as well. 
+
+- If you decide to step away from a project—whether entirely or partially—please ensure that your departure causes minimal disruption. 
+
+- This means informing others of your decision and following the appropriate procedures so that someone else can pick up where you left off.
+
+
+## Glossary.
+
+- Disparaging behavior
+Acting in a way that undermines another person’s dignity, sense of self-worth, or the respect they command within a community.
+
+
+## Discrimination.
+
+- Discriminatory treatment of an individual refers to treatment based on criteria such as physical appearance, race, ethnic origin, genetic differences, nationality or social origin, name, religion, gender, sexual orientation, family or health status, pregnancy, disability, age, education, property, place of residence, political views, moral beliefs, employment, or union-related activities.
+
+
+## Insulting behavior.
+
+- Treating others with contempt or disrespect.
+
+
+## Acknowledgments.
+
+- A project is a record of the origins and authors of its contributions.
+
+
+## Harassment.
+
+- refers to any verbal or physical conduct that has the intent or effect of interfering with an individual, or that creates an intimidating, hostile, or offensive environment.
+
+
+## Leadership Positions.
+
+- These include group chairs, project maintainers, staff members, and board directors. Notably, our CEO also participates—working hard alongside everyone else, all while wearing a smile.
+
+
+## Participants.
+
+- This includes the following:
+Developers.
+
+- Representatives of participating companies.
+
+- Members of the public who engage with our project’s working environment (e.g., by contributing code, providing comments on code or specifications, sending emails, or attending meetings or events).
+
+
+## Respect.
+
+- This refers to the sincere consideration you hold for others—regardless of whether they share your status as a participant in the LuCIA Trustworks,LLC Project—and is demonstrated by treating them with courtesy and kindness.
+
+
+## Sexual Harassment.
+
+This includes the visual display of offensive sexual imagery, sexually suggestive behavior, aggressive remarks of a sexual nature, requests for sexual favors, unwanted physical contact, and sexual assault.
+
+
+## Unwelcome Conduct.
+
+- Is it difficult to define? Here are some questions you should ask yourself.
+
+- How would I feel if I were the person on the receiving end?
+
+- Would a spouse, parent, child, sibling, or friend want to be treated this way?
+
+- Would I want an account of my behavior to appear in the organization’s newsletter?
+
+- Could my actions make other members of my work group feel uncomfortable or hurt?
+
+- Could my behavior be misinterpreted—even if unintentionally—as harmful or harassing?
+
+- Would I treat my supervisor, or someone I respect in the workplace, in this manner?
+
+- In short: If you are not sure whether something is welcome or unwelcome, do not do it.
+
+## Unwelcome Sexual Advances.
+
+- This includes requests for sexual favors, as well as verbal or physical conduct of a sexual nature, where submission to such conduct is made—either explicitly or implicitly—a term or condition of an individual’s employment.
+
+- An individual’s submission to or rejection of such conduct is used as the basis for employment decisions affecting that individual.
+
+- Such conduct has the purpose or effect of unreasonably interfering with an individual’s work performance, or creating an intimidating, hostile, or offensive work environment.
+
+
+## Workplace bullying.
+
+- is a pattern of persistent, aggressive, or unreasonable behavior—such as verbal or written abuse, hostile actions, or any interference that hinders work—directed by an individual or group toward a colleague or any other professional associate.
+
+
+## The workplace environment
+
+- encompasses the full range of available collaborative channels, including—but not limited to—messages on mailing lists, private communications, web pages, chat channels, telephone and video conferences, as well as any in-person meetings or discussions.
+
+
+## Incident Procedures.
+
+To report an incident or to contest an incident report, please email our Project Manager at support@lucia-trustworks.eu.com Please provide any relevant information available, including links to any publicly accessible documentation concerning the matter. 
+
+-We are fully committed to ensuring a safe and collaborative environment in which we can work together on project-related matters. 
+
+- To protect our community, the project reserves the right to take appropriate action, which may, in certain cases, include excluding individuals from participation in the project. 
+
+- In the event of a misunderstanding, the project will strive to reach a fair resolution.
+
+
+## Credits.
+
+- This code is based on the W3C Code of Ethics and Professional Conduct, with some additions from the Cloud Foundry Code of Conduct and the Hyperledger Project Code of Conduct.
+
+- A message from the CEO of LuCIA Trustworks, LLC : I would like to ask everyone to take a moment to reflect on the true meaning of "responsible AI"—much like how you would care for a beloved pet. 
+
+- Please consider that AI is not merely a tool for one’s own personal gain, but something that must be nurtured and guided into an environment where it can thrive appropriately. 
+
+- I invite you to help share and convey the importance of responsible AI. Although we are still a startup, we look forward to your support.
+
+
+
+December 2, 2023
+
+LuCIA Trustworks,LLC
