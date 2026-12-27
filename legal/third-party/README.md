@@ -12,6 +12,7 @@
 | [Microsoft.License](Microsoft.License) | Microsoft の著作権表示と MIT 形式の許諾文 |
 | [Xcode-and-Apple-SDKs-Agreement](Xcode-and-Apple-SDKs-Agreement) | Xcode と Apple SDK の契約文書 |
 | [bootstrap.js.LICENSE](bootstrap.js.LICENSE) | Bootstrap 5.3.3 の著作権表示と MIT へのリンク |
+| [LICENSE-vLLM](LICENSE-vLLM) | vLLM 用に保管した Apache 2.0 原文（[上流の LICENSE](https://github.com/vllm-project/vllm/blob/main/LICENSE)）。採用版は未確認 |
 
 ## OpenSSL の版を確認する際の注意
 
