@@ -659,6 +659,7 @@ LuCIA Trustworks, LLC. の企業統治、AIガバナンス、セキュリティ�
 | [セキュリティ方針](SECURITY.md) | 脆弱性の報告と対応 |
 | [AIの権限と説明責任](governance/AUTHORITY-AND-ACCOUNTABILITY.md) | 認可、実行、監査の責任分担 |
 | [ライセンス方針](legal/LICENSE-POLICY.md) | 自社成果物と第三者資料の利用条件 |
+| [第三者のライセンス・契約文書](legal/third-party/README.md) | LLVM、Swift、libc++、OpenSSL、Microsoft、Apple、AMD、Bootstrap の原文一覧 |
 | [Apple開発環境](technology/apple/APPLE-SWIFT-XCODE-BOUNDARY.md) | Swift・Xcodeの適用範囲 |
 | [Firebase採用基準](technology/firebase/FIREBASE-ADOPTION-GATE.md) | Firebaseを導入する場合の審査項目 |
 
