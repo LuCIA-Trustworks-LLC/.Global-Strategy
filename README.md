@@ -185,6 +185,8 @@ Baseline v0.1 is a governance design, not a certification or legal opinion. A re
 
 ## How to contribute
 
+See the [contribution guidelines](CONTRIBUTING.md) for review requirements by change type.
+
 1. Open a pull request for every change. Describe the purpose, the files affected, and how you tested the change.
 2. For changes that affect security, governance, licensing, or authorization, obtain approval from the designated human owner before merging.
 
@@ -651,8 +653,8 @@ LuCIA Trustworks, LLC. の企業統治、AIガバナンス、セキュリティ�
 
 | 文書 | 内容 |
 | --- | --- |
-| [行動規範](CODE_OF_CONDUCT.md) | 参加者が守る行動基準 |
-| [作業指示](AGENTS.md) | AIエージェントが作業するときのルール |
+| [行動規範](Code%20of%20Conduct.txt) | 参加者が守る行動基準 |
+| [作業指示](Explanations/md/AGENTS.md) | AIエージェントが作業するときのルール |
 | [貢献手順](#how-to-contribute) | 変更提案、レビュー、承認の流れ |
 | [セキュリティ方針](SECURITY.md) | 脆弱性の報告と対応 |
 | [AIの権限と説明責任](governance/AUTHORITY-AND-ACCOUNTABILITY.md) | 認可、実行、監査の責任分担 |
