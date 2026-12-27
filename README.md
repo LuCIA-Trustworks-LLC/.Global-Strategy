@@ -206,12 +206,11 @@ All changes use a pull request. Security-, governance-, license-, or authorizati
 
 ##  © 2026 AegisAI Project · © 2026 SeaAI Project · LuCIA Trustworks, LLC
 
----------------
-
 ## AI Security Architecture.
 
 
 ```mermaid
+
 flowchart TD
     A["Multi-Provider Intelligence"] --> B["Provider Adapters"]
     B --> C["AegisAI Kernel"]
@@ -599,12 +598,70 @@ These references inform the project; they do not imply certification, endorsemen
 
 Current work focuses on the authorization contract, grant lifecycle, policy binding, provenance, evidence, replay resistance, and auditable runtime execution.
 
--------------
+--------------
+
+<div align="center">
+
+**Trust is not a feature added after execution. It is the condition that makes execution possible.**
+
+© 2026 AegisAI Project · © 2026 SeaAI Project · LuCIA Trustworks, LLC.
+
+</div>
+
+## nOrchestration diagram. 
+
+- 2026©AegisAI,SeaAI,Project.
+
+``` mermaid
+
+
+flowchart TD
+    CEO["CEO / Miyazaki"]
+    S["SeaAI / Soll 管理責任者"]
+    A["Astra"]
+    L["Luna"]
+    E["External Agents"]
+    K["AegisAI Kernel"]
+    R["Runtime"]
+    M["Models / API / MCP"]
+
+    CEO --> S
+    S --> A
+    S --> L
+    S --> E
+    A --> K
+    L --> K
+    E --> K
+    S --> K
+    K --> R
+    R --> M
+    
+```
+
+# LuCIA Trustworks Global Strategy.
+
+LuCIA Trustworks, LLC. の企業統治、AIガバナンス、セキュリティ、
+技術採用およびライセンスの方針を管理するリポジトリです。
+
+| 文書 | 内容 |
+| --- | --- |
+| [行動規範](CODE_OF_CONDUCT.md) | 参加者が守る行動基準 |
+| [作業指示](AGENTS.md) | AIエージェントが作業するときのルール |
+| [貢献手順](CONTRIBUTING.md) | 変更提案、レビュー、承認の流れ |
+| [セキュリティ方針](SECURITY.md) | 脆弱性の報告と対応 |
+| [AIの権限と説明責任](governance/AUTHORITY-AND-ACCOUNTABILITY.md) | 認可、実行、監査の責任分担 |
+| [ライセンス方針](legal/LICENSE-POLICY.md) | 自社成果物と第三者資料の利用条件 |
+| [Apple開発環境](technology/apple/APPLE-SWIFT-XCODE-BOUNDARY.md) | Swift・Xcodeの適用範囲 |
+| [Firebase採用基準](technology/firebase/FIREBASE-ADOPTION-GATE.md) | Firebaseを導入する場合の審査項目 |
+
+
+--------------
 
 ## Organization.
 
 AegisAI is a project of **LuCIA Trustworks, LLC.**  
 Related research and creative direction: **SeaAI Project.**
+
 
 ---------------
 
@@ -715,34 +772,6 @@ This optimized representation of the model is included in your app bundle
 and is what’s used to make predictions while the app is running on a device. 
 
 
----
-
-<div align="center">
-
-**Trust is not a feature added after execution. It is the condition that makes execution possible.**
-
-© 2026 AegisAI Project · © 2026 SeaAI Project · LuCIA Trustworks, LLC.
-
-</div>
-
-
-# LuCIA Trustworks Global Strategy.
-
-LuCIA Trustworks, LLC. の企業統治、AIガバナンス、セキュリティ、
-技術採用およびライセンスの方針を管理するリポジトリです。
-
-| 文書 | 内容 |
-| --- | --- |
-| [行動規範](CODE_OF_CONDUCT.md) | 参加者が守る行動基準 |
-| [作業指示](AGENTS.md) | AIエージェントが作業するときのルール |
-| [貢献手順](CONTRIBUTING.md) | 変更提案、レビュー、承認の流れ |
-| [セキュリティ方針](SECURITY.md) | 脆弱性の報告と対応 |
-| [AIの権限と説明責任](governance/AUTHORITY-AND-ACCOUNTABILITY.md) | 認可、実行、監査の責任分担 |
-| [ライセンス方針](legal/LICENSE-POLICY.md) | 自社成果物と第三者資料の利用条件 |
-| [Apple開発環境](technology/apple/APPLE-SWIFT-XCODE-BOUNDARY.md) | Swift・Xcodeの適用範囲 |
-| [Firebase採用基準](technology/firebase/FIREBASE-ADOPTION-GATE.md) | Firebaseを導入する場合の審査項目 |
-
-
 ## Changes to policies are managed in a way that allows for the tracking of the reasons for the changes, their impact, and the records of their approval.
 
 ## Overview of the Virtualization framework
@@ -805,7 +834,6 @@ These additions allow developers to build seamless workflows ranging from contin
 
 
 Search - Apple Developer
-
 
 
 <!--
