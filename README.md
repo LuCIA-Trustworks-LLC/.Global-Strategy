@@ -26,6 +26,9 @@
   <img width="60" src="https://raw.githubusercontent.com/LuCIA-Trustworks-LLC/.Global-Strategy/refs/heads/main/CSF_%E8%AA%8D%E8%A8%BC.WEBP"> <img width="60" src="https://raw.githubusercontent.com/LuCIA-Trustworks-LLC/.Global-Strategy/refs/heads/main/assets/Business-images/CSA%20Japan.PNG"> <img width="60" src="https://raw.githubusercontent.com/LuCIA-Trustworks-LLC/.Global-Strategy/refs/heads/main/assets/Business-images/CSA%20San%20Francisco.PNG">
 </p>
 
+
+[![skills.sh](https://skills.sh/b/owner/repo)](https://skills.sh/owner/repo)
+
 ------------
 
 [![PkgGoDev](https://img.shields.io/badge/go.dev-docs-007d9c?style=flat-square&logo=go&logoColor=white)](https://pkg.go.dev/github.com/docker/compose/v5)
