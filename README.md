@@ -183,9 +183,14 @@ Baseline v0.1 is a governance design, not a certification or legal opinion. A re
 
 ----------------
 
-## Contribution gate.
+## How to contribute
 
-All changes use a pull request. Security-, governance-, license-, or authorization-sensitive changes require human approval from the designated owner. AI agents may draft and test; they may not self-approve, merge, publish, rotate credentials, or change their own authority.
+1. Open a pull request for every change. Describe the purpose, the files affected, and how you tested the change.
+2. For changes that affect security, governance, licensing, or authorization, obtain approval from the designated human owner before merging.
+
+AI agents may draft changes and run tests. They may not approve their own work, merge changes, publish content, rotate credentials, or change their own authority.
+
+<img src="./assets/Business-images/LuCIA%20Trustworks%20%E3%83%AD%E3%82%B3%E3%82%99.PNG" alt="LuCIA Trustworks" width="320">
 
 ---------------
 
@@ -204,8 +209,6 @@ All changes use a pull request. Security-, governance-, license-, or authorizati
 <img width="auto" src="https://raw.githubusercontent.com/LuCIA-Trustworks-LLC/.Global-Strategy/refs/heads/main/assets/Business-images/46DACB1A-303E-4C5A-83B4-D826994E34B7.PNG">
 
 ---------------
-
-<img width="auto" src="https://raw.githubusercontent.com/LuCIA-Trustworks-LLC/.Global-Strategy/refs/heads/main/assets/Business-images/LuCIA%20Trustworks%20%E3%83%AD%E3%82%B3%E3%82%99.PNG">
 
 ##  © 2026 AegisAI Project · © 2026 SeaAI Project · LuCIA Trustworks, LLC
 
@@ -650,7 +653,7 @@ LuCIA Trustworks, LLC. の企業統治、AIガバナンス、セキュリティ�
 | --- | --- |
 | [行動規範](CODE_OF_CONDUCT.md) | 参加者が守る行動基準 |
 | [作業指示](AGENTS.md) | AIエージェントが作業するときのルール |
-| [貢献手順](CONTRIBUTING.md) | 変更提案、レビュー、承認の流れ |
+| [貢献手順](#how-to-contribute) | 変更提案、レビュー、承認の流れ |
 | [セキュリティ方針](SECURITY.md) | 脆弱性の報告と対応 |
 | [AIの権限と説明責任](governance/AUTHORITY-AND-ACCOUNTABILITY.md) | 認可、実行、監査の責任分担 |
 | [ライセンス方針](legal/LICENSE-POLICY.md) | 自社成果物と第三者資料の利用条件 |
