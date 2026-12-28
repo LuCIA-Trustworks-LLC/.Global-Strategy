@@ -687,6 +687,12 @@ Please send questions or feedback regarding this template to framework-profiles@
 
 ---------------
 
+<p align="center">
+
+<img src="https://swift.org/assets/images/swift.svg" alt="Swift logo" height="65" >
+
+</p>
+
 [Core ML Tools](https://apple.github.io/coremltools/docs-guides/source/overview-coremltools.html)
 <img width="70" src="https://raw.githubusercontent.com/apple/coremltools/refs/heads/main/docs/logo.png">[![Swift 6.0+](https://img.shields.io/badge/Swift-6.0%2B-orange.svg)])[Xcode 27](https://developer.apple.com/xcode/whats-new/)<img width="70" src="https://raw.githubusercontent.com/LuCIA-Trustworks-LLC/.Global-Strategy/refs/heads/main/assets/Business-images/IMG_Xcode.jpg">
 
