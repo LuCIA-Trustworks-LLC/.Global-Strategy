@@ -26,8 +26,8 @@ jobs:
 
           required_files=(
             README.md
-            AGENTS.md
-            CODE_OF_CONDUCT.md
+            Explanations/md/AGENTS.md
+            "Code of Conduct.txt"
             CONTRIBUTING.md
             SECURITY.md
             legal/LICENSE-POLICY.md
