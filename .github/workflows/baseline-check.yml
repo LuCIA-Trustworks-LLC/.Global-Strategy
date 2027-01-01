@@ -30,6 +30,7 @@ jobs:
             CODE_OF_CONDUCT.md
             CONTRIBUTING.md
             SECURITY.md
+            LICENSE
             legal/LICENSE-POLICY.md
           )
 
@@ -45,4 +46,11 @@ jobs:
             exit 1
           fi
 
-          printf 'All required governance files are present and non-empty.\n'
+          # Root license is pinned to the currently approved AGPL v3 blob.
+          expected_license="0ad25db4bd1d86c452db3f9602ccdbe172438f52"
+          actual_license="$(git hash-object -- LICENSE)"
+          if [[ "$actual_license" != "$expected_license" ]]; then
+            printf 'Root LICENSE differs from the approved baseline. Human review required.\n' >&2
+            exit 1
+          fi
+          printf 'All required governance files are present and non-empty; root LICENSE matches.\n' 
